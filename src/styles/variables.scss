@@ -1,0 +1,28 @@
+// Colors (Synchronized with globals.css & Light UI-SPEC)
+$primary: #00C8FF; // Electric Cyan
+$secondary: #9D4EDD; // Deep Purple
+$heading: #0F172A; // Slate 900
+$text: #475569; // Slate 600
+$bg-base: #FFFFFF;
+$bg-light: #F8FAFC;
+
+// Typography
+$font-primary: 'Inter', sans-serif;
+$font-body: 'Inter', sans-serif;
+
+$font-size-base: 16px;
+$line-height-base: 1.75;
+
+// Layout
+$container-max-width: 1280px;
+$section-padding: 120px 0;
+$navbar-height: 100px;
+
+// Shadows
+$shadow-sm: 0 5px 15px rgba(14, 17, 51, 0.05);
+$shadow-md: 0 10px 30px rgba(14, 17, 51, 0.08);
+$shadow-lg: 0 20px 40px rgba(14, 17, 51, 0.12);
+
+// Transitions
+$transition-base: all 0.3s ease-in-out;
+$transition-slow: all 0.5s ease-in-out;

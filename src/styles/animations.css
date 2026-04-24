@@ -1,0 +1,251 @@
+/* Custom Animation System */
+@media (prefers-reduced-motion: no-preference) {
+  /* Entrance Animations */
+  [data-animate="fade-up"] {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+    will-change: opacity, transform;
+  }
+  
+  [data-animate="fade-left"] {
+    opacity: 0;
+    transform: translateX(-30px);
+    transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+    will-change: opacity, transform;
+  }
+
+  [data-animate="fade-right"] {
+    opacity: 0;
+    transform: translateX(30px);
+    transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+    will-change: opacity, transform;
+  }
+
+  [data-animate="zoom-in"] {
+    opacity: 0;
+    transform: scale(0.9);
+    transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+    will-change: opacity, transform;
+  }
+
+  /* Applied by Observer */
+  [data-animate].is-visible {
+    opacity: 1;
+    transform: translate(0) scale(1);
+  }
+
+  /* Stagger Delays */
+  .delay-100 { transition-delay: 100ms !important; }
+  .delay-200 { transition-delay: 200ms !important; }
+  .delay-300 { transition-delay: 300ms !important; }
+  .delay-400 { transition-delay: 400ms !important; }
+  .delay-500 { transition-delay: 500ms !important; }
+
+  /* Continuous/Hover Animations */
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+  }
+
+  .anim-float {
+    animation: float 6s ease-in-out infinite;
+  }
+  
+  .anim-float-subtle {
+    animation: float 8s ease-in-out infinite;
+  }
+
+  @keyframes pulse-glow {
+    0% { box-shadow: 0 0 0 0 rgba(0, 200, 255, 0.4); }
+    70% { box-shadow: 0 0 0 15px rgba(0, 200, 255, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(0, 200, 255, 0); }
+  }
+
+  .anim-pulse-cta {
+    animation: pulse-glow 2s infinite;
+  }
+
+  @keyframes pulse-secondary {
+    0% { box-shadow: 0 0 0 0 rgba(157, 78, 221, 0.4); }
+    70% { box-shadow: 0 0 0 15px rgba(157, 78, 221, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(157, 78, 221, 0); }
+  }
+
+  .anim-pulse-secondary {
+    animation: pulse-secondary 2s infinite;
+  }
+
+  @keyframes bounce-small {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-5px); }
+  }
+
+  .hover-bounce-icon:hover {
+    animation: bounce-small 0.5s ease;
+  }
+
+  .hover-lift {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .hover-lift:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+  }
+
+  .hover-lift-rotate {
+    transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.4s ease;
+  }
+
+  .hover-lift-rotate:hover {
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 30px 60px rgba(0, 200, 255, 0.1);
+  }
+  
+  .hover-glow-border {
+    transition: box-shadow 0.3s ease, border-color 0.3s ease;
+  }
+  
+  .hover-glow-border:hover {
+    border-color: rgba(0, 200, 255, 0.4);
+    box-shadow: 0 0 20px rgba(0, 200, 255, 0.15);
+  }
+
+  /* Focus Glow for Inputs */
+  .focus-glow {
+    transition: box-shadow 0.3s ease, border-color 0.3s ease;
+  }
+  .focus-glow:focus {
+    outline: none;
+    border-color: rgba(0, 200, 255, 0.8);
+    box-shadow: 0 0 15px rgba(0, 200, 255, 0.3);
+  }
+
+  .hover-zoom-img img {
+    transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  
+  .hover-zoom-img:hover img {
+    transform: scale(1.08);
+  }
+
+  .hover-icon-rotate:hover {
+    transform: rotate(15deg) scale(1.1);
+    transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .hover-underline-anim {
+    position: relative;
+    text-decoration: none;
+  }
+  .hover-underline-anim::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 1px;
+    bottom: -2px;
+    left: 0;
+    background-color: currentColor;
+    transition: width 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  .hover-underline-anim:hover::after {
+    width: 100%;
+  }
+
+  .anim-text-gradient {
+    background-size: 200% auto;
+    animation: gradientShift 4s linear infinite;
+  }
+  
+  @keyframes gradientShift {
+    0% { background-position: 0% center; }
+    100% { background-position: 200% center; }
+  }
+
+  /* Star Pop Animation for Testimonials */
+  @keyframes star-pop {
+    0% { transform: scale(0); opacity: 0; }
+    50% { transform: scale(1.2); }
+    100% { transform: scale(1); opacity: 1; }
+  }
+
+  .anim-star-pop.is-visible {
+    animation: star-pop 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  }
+}
+
+/* Base states if user prefers reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  [data-animate] {
+    opacity: 1;
+    transform: none;
+  }
+}
+/* Background Animations */
+@keyframes floating-shapes {
+  0%, 100% { transform: translate(0, 0) rotate(0deg); }
+  33% { transform: translate(30px, -50px) rotate(5deg); }
+  66% { transform: translate(-20px, 20px) rotate(-5deg); }
+}
+
+@keyframes gradient-shift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes light-pulse {
+  0%, 100% { opacity: 0.1; transform: scale(1); }
+  50% { opacity: 0.3; transform: scale(1.1); }
+}
+
+@keyframes grid-move {
+  0% { transform: translateY(0); }
+  100% { transform: translateY(40px); }
+}
+
+.anim-bg-gradient {
+  background-size: 200% 200%;
+  animation: gradient-shift 10s ease infinite;
+}
+
+.anim-floating-shapes {
+  animation: floating-shapes 8s ease-in-out infinite;
+}
+
+.anim-light-pulse {
+  animation: light-pulse 6s ease-in-out infinite;
+}
+
+.anim-grid-bg {
+  position: relative;
+}
+
+.anim-noise-bg {
+  position: relative;
+}
+
+.anim-noise-bg::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3联%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+  opacity: 0.03;
+  pointer-events: none;
+  mix-blend-mode: overlay;
+}
+
+.anim-dark-overlay {
+  position: relative;
+}
+
+.anim-dark-overlay::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 50% 50%, transparent 0%, rgba(0,0,0,0.4) 100%);
+  animation: light-pulse 12s ease-in-out infinite;
+  pointer-events: none;
+  z-index: 1;
+}

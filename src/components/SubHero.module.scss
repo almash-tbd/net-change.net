@@ -1,0 +1,52 @@
+@import '../styles/variables';
+
+.subHero {
+  position: relative;
+  padding: 150px 0 100px;
+  background-color: $heading;
+  overflow: hidden;
+  text-align: center;
+  color: $white;
+
+  .bg {
+    position: absolute;
+    inset: 0;
+    background-image: url('/images/common/office_gradient.webp');
+    background-size: cover;
+    background-position: center;
+    opacity: 0.2;
+  }
+
+  .container {
+    position: relative;
+    z-index: 10;
+  }
+
+  h1 {
+    font-size: 45px;
+    margin-bottom: 20px;
+    font-weight: 800;
+  }
+
+  .breadcrumbs {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    font-weight: 600;
+    font-size: 16px;
+
+    a {
+      color: rgba($white, 0.7);
+      text-decoration: none;
+      &:hover { color: $primary; }
+    }
+
+    .sep {
+      color: $primary;
+    }
+
+    .current {
+      color: $primary;
+    }
+  }
+}

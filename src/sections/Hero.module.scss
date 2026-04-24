@@ -1,0 +1,113 @@
+@import '../styles/variables';
+
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  background-color: $heading;
+  overflow: hidden;
+  padding: 180px 0;
+
+  @media (max-width: 991px) {
+    padding: 120px 0;
+    min-height: auto;
+  }
+
+  .bg-img {
+    position: absolute;
+    inset: 0;
+    background-image: url('/images/blog/listing_secondary.webp');
+    background-size: cover;
+    background-position: center;
+    z-index: 1;
+
+    &::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(90deg, rgba($heading, 0.9) 0%, rgba($heading, 0.6) 100%);
+    }
+  }
+
+  .container {
+    position: relative;
+    z-index: 10;
+    max-width: $container-max-width;
+    margin: 0 auto;
+    padding: 0 15px;
+  }
+
+  .content {
+    max-width: 800px;
+    color: $white;
+
+    .sub-title {
+      font-size: 16px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      color: $primary;
+      margin-bottom: 25px;
+      display: block;
+    }
+
+    h1 {
+      font-size: 80px;
+      line-height: 1.1;
+      margin-bottom: 30px;
+      color: $white;
+      font-weight: 800;
+
+      @media (max-width: 991px) {
+        font-size: 60px;
+      }
+
+      @media (max-width: 767px) {
+        font-size: 40px;
+      }
+    }
+
+    p {
+      font-size: 18px;
+      color: rgba($white, 0.8);
+      margin-bottom: 45px;
+      max-width: 650px;
+      line-height: 1.8;
+    }
+
+    .btn-group {
+      display: flex;
+      gap: 25px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .video-link {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      font-weight: 700;
+      color: $white;
+      cursor: pointer;
+      transition: $transition-base;
+
+      &:hover {
+        color: $primary;
+        .play-btn { background-color: $white; color: $primary; }
+      }
+
+      .play-btn {
+        width: 60px;
+        height: 60px;
+        background-color: $primary;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: $transition-base;
+        box-shadow: 0 0 20px rgba($primary, 0.5);
+      }
+    }
+  }
+}

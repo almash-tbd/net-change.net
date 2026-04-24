@@ -1,0 +1,114 @@
+@import '../styles/variables';
+
+.testimonials {
+  padding: 120px 0;
+  background-color: $white;
+
+  .grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+
+    @media (max-width: 991px) {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .content {
+    h2 {
+      font-size: 50px;
+      margin-bottom: 30px;
+
+      @media (max-width: 767px) {
+        font-size: 35px;
+      }
+    }
+  }
+
+  .slider-box {
+    position: relative;
+    
+    .card {
+      background-color: $light;
+      padding: 60px 50px;
+      border-radius: 15px;
+      position: relative;
+
+      .quote-icon {
+        position: absolute;
+        top: 40px;
+        right: 40px;
+        color: rgba($primary, 0.1);
+        width: 100px;
+        height: 100px;
+      }
+
+      .stars {
+        display: flex;
+        gap: 5px;
+        margin-bottom: 25px;
+        color: #FFB300;
+      }
+
+      p {
+        font-size: 22px;
+        font-style: italic;
+        font-weight: 500;
+        color: $heading;
+        margin-bottom: 40px;
+        line-height: 1.6;
+      }
+
+      .user {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+
+        img {
+          width: 70px;
+          height: 70px;
+          border-radius: 50%;
+          object-fit: cover;
+        }
+
+        .name {
+          font-size: 20px;
+          font-weight: 800;
+          display: block;
+          color: $heading;
+        }
+
+        .role {
+          font-size: 14px;
+          color: $text;
+        }
+      }
+    }
+
+    .controls {
+      display: flex;
+      gap: 15px;
+      margin-top: 30px;
+
+      .btn-nav {
+        width: 50px;
+        height: 50px;
+        border: 2px solid rgba($primary, 0.2);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: $transition-base;
+        color: $primary;
+        cursor: pointer;
+
+        &:hover {
+          background-color: $primary;
+          color: $white;
+          border-color: $primary;
+        }
+      }
+    }
+  }
+}

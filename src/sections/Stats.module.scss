@@ -1,0 +1,61 @@
+@import '../styles/variables';
+
+.stats {
+  padding: 100px 0;
+  background-color: $heading;
+  position: relative;
+  overflow: hidden;
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+
+    @media (max-width: 991px) {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    @media (max-width: 575px) {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .stat-card {
+    text-align: center;
+    color: $white;
+
+    .icon-box {
+      width: 70px;
+      height: 70px;
+      background-color: rgba($white, 0.1);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 25px;
+      color: $primary;
+      transition: $transition-base;
+
+      &:hover {
+        background-color: $primary;
+        color: $white;
+      }
+    }
+
+    .number {
+      font-size: 45px;
+      font-weight: 800;
+      display: block;
+      margin-bottom: 10px;
+      line-height: 1;
+    }
+
+    .label {
+      font-size: 16px;
+      font-weight: 600;
+      color: rgba($white, 0.7);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+  }
+}

@@ -1,0 +1,183 @@
+/* Redesign Spacing and Typography System for Home Page Only */
+
+.home-container {
+  /* Spacing Tokens (8px system) */
+  --home-section-py: 120px;
+  --home-section-py-mobile: 80px;
+  --home-container-px: 24px;
+  --home-container-px-mobile: 16px;
+  --home-grid-gap: 30px;
+  --home-grid-gap-mobile: 20px;
+  --home-card-padding: 30px;
+  --home-card-padding-mobile: 20px;
+  
+  /* Typography Tokens */
+  --home-h1-size: 64px;
+  --home-h1-size-tablet: 56px;
+  --home-h1-size-mobile: 48px;
+  
+  --home-h2-size: 40px;
+  --home-h2-size-tablet: 36px;
+  --home-h2-size-mobile: 32px;
+  
+  --home-h3-size: 28px;
+  --home-h3-size-mobile: 24px;
+  
+  --home-body-size: 18px;
+  --home-body-size-mobile: 16px;
+  
+  --home-small-size: 14px;
+  --home-small-size-mobile: 12px;
+
+  /* Line Heights */
+  --home-line-height-heading: 1.15;
+  --home-line-height-body: 1.7;
+}
+
+/* 1. Global Section Spacing */
+.home-container section,
+.home-container .section-padding {
+  padding-top: var(--home-section-py) !important;
+  padding-bottom: var(--home-section-py) !important;
+}
+
+/* Ensure container consistency */
+.home-container .container-custom {
+  padding-left: var(--home-container-px) !important;
+  padding-right: var(--home-container-px) !important;
+  max-width: 1240px !important;
+}
+
+/* 2. Typography Hierarchy Overrides */
+
+/* H1 - Hero Heading */
+.home-container h1 {
+  font-size: var(--home-h1-size) !important;
+  line-height: var(--home-line-height-heading) !important;
+  font-weight: 700 !important;
+  margin-bottom: 32px !important;
+  letter-spacing: -0.02em !important;
+  text-transform: none !important; /* Allow mixed case for hero unless specified */
+}
+
+/* H2 - Section Headings */
+.home-container h2,
+.home-container [class*="text-4xl"],
+.home-container [class*="text-5xl"] {
+  font-size: var(--home-h2-size) !important;
+  line-height: 1.2 !important;
+  font-weight: 600 !important;
+  margin-bottom: 24px !important; /* Heading -> Paragraph spacing */
+}
+
+/* Specific fix for Stats numbers which should be large but not necessarily H2-sized */
+.home-container .text-primary.text-4xl,
+.home-container .text-primary.text-5xl {
+  font-size: calc(var(--home-h2-size) * 1.2) !important;
+  margin-bottom: 8px !important;
+}
+
+/* H3 - Subheadings */
+.home-container h3,
+.home-container [class*="text-xl"], 
+.home-container [class*="text-2xl"] {
+  font-size: var(--home-h3-size) !important;
+  line-height: 1.3 !important;
+  font-weight: 600 !important;
+  margin-bottom: 16px !important;
+}
+
+/* Body Text */
+.home-container p,
+.home-container .text-text,
+.home-container [class*="text-sm"],
+.home-container [class*="text-base"],
+.home-container [class*="text-lg"] {
+  font-size: var(--home-body-size) !important;
+  line-height: var(--home-line-height-body) !important;
+  font-weight: 400 !important;
+  margin-bottom: 32px !important; /* Paragraph -> Button spacing */
+}
+
+/* Small Text / Labels */
+.home-container .sub-title,
+.home-container .text-xs,
+.home-container [class*="text-[10px]"],
+.home-container [class*="text-[11px]"],
+.home-container [class*="text-[13px]"] {
+  font-size: var(--home-small-size) !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.15em !important;
+  text-transform: uppercase !important;
+}
+
+/* 3. Component Spacing & Grid */
+
+/* Grid gaps */
+.home-container .grid {
+  gap: var(--home-grid-gap) !important;
+}
+
+/* Card padding */
+.home-container [class*="p-10"],
+.home-container [class*="p-14"],
+.home-container [class*="p-16"],
+.home-container .bg-heading.rounded-3xl,
+.home-container .group.relative.bg-white {
+  padding: var(--home-card-padding) !important;
+}
+
+/* Fix uneven spacing between components/sections */
+.home-container > main > *:not(:last-child) {
+  margin-bottom: 0 !important; /* Standardize section gaps via padding */
+}
+
+/* 4. Responsive Behavior */
+
+@media (max-width: 1024px) {
+  .home-container {
+    --home-h1-size: var(--home-h1-size-tablet);
+    --home-h2-size: var(--home-h2-size-tablet);
+    --home-section-py: 100px;
+  }
+}
+
+@media (max-width: 768px) {
+  .home-container {
+    --home-h1-size: var(--home-h1-size-mobile);
+    --home-h2-size: var(--home-h2-size-mobile);
+    --home-h3-size: var(--home-h3-size-mobile);
+    --home-body-size: var(--home-body-size-mobile);
+    --home-small-size: var(--home-small-size-mobile);
+    --home-section-py: var(--home-section-py-mobile);
+    --home-container-px: var(--home-container-px-mobile);
+    --home-grid-gap: var(--home-grid-gap-mobile);
+    --home-card-padding: var(--home-card-padding-mobile);
+  }
+  
+  .home-container h1 {
+    margin-bottom: 24px !important;
+  }
+  
+  .home-container h2 {
+    margin-bottom: 20px !important;
+  }
+  
+  .home-container p {
+    margin-bottom: 24px !important;
+  }
+}
+
+/* Specific layout fixes for vertical rhythm */
+.home-container .sub-title {
+  margin-bottom: 16px !important; /* Standardized gap before heading */
+}
+
+.home-container .section-padding h2 + p {
+  margin-top: 0 !important;
+}
+
+.home-container .btn,
+.home-container .inline-flex {
+  margin-bottom: 0 !important;
+}

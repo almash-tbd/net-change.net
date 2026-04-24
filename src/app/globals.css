@@ -1,0 +1,315 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #FD4A18;
+  --color-accent: #FD4A18;
+  --color-secondary: #003566;
+  --color-heading: #001D3D;
+  --color-text: #475569;
+  --color-text-muted: #94A3B8;
+  --color-bg-base: #FFFFFF;
+  --color-bg-light: #F8F9FA;
+
+  --font-inter: "Inter", sans-serif;
+  --font-bebas-neue: var(--font-bebas-neue), sans-serif;
+
+  --shadow-premium: 0 10px 40px rgba(15, 23, 42, 0.05);
+  --shadow-premium-lg: 0 30px 60px rgba(15, 23, 42, 0.12);
+  --shadow-solutek: 0 10px 30px -5px rgba(0, 0, 0, 0.05), 0 4px 6px -2px rgba(0, 0, 0, 0.02);
+  --shadow-solutek-hover: 0 25px 50px -12px rgba(253, 74, 24, 0.15), 0 10px 20px -5px rgba(0, 0, 0, 0.05);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply font-inter text-text bg-bg-base antialiased;
+    line-height: 1.7;
+    font-size: 17px;
+  }
+
+  h1, .text-4xl, .text-5xl, .text-6xl, .text-\[56px\], .text-5\.5xl {
+    @apply font-bold text-heading tracking-tight;
+    font-size: clamp(36px, 5vw, 44px) !important;
+    line-height: 1.2 !important;
+    margin-bottom: 24px !important;
+  }
+
+  h2, .text-3xl, .md\:text-5xl {
+    @apply font-semibold text-heading tracking-tight;
+    font-size: clamp(28px, 4vw, 32px) !important;
+    line-height: 1.25 !important;
+    margin-bottom: 20px !important;
+  }
+
+  h3, .text-xl, .text-2xl {
+    @apply font-semibold text-heading tracking-tight;
+    font-size: clamp(22px, 3.5vw, 24px) !important;
+    line-height: 1.3 !important;
+    margin-bottom: 16px !important;
+  }
+
+  p {
+    @apply mb-5 last:mb-0 text-text;
+    line-height: 1.7;
+  }
+}
+
+@layer components {
+  .container-custom {
+    @apply max-w-[1240px] mx-auto px-6 lg:px-8 w-full;
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center px-10 py-5 rounded-full font-bold transition-all duration-300 gap-3 cursor-pointer text-[13px] uppercase tracking-widest border-2 border-transparent;
+  }
+
+  .btn-primary {
+    @apply bg-accent text-heading hover:bg-secondary hover:text-white hover:shadow-xl transform hover:-translate-y-1;
+  }
+
+  .btn-outline {
+    @apply border-accent text-accent hover:bg-accent hover:text-white hover:-translate-y-1;
+  }
+
+  .btn-white {
+    @apply bg-white text-primary hover:bg-accent hover:text-white shadow-xl hover:-translate-y-1;
+  }
+
+  .sub-title {
+    @apply relative inline-block pl-8 text-secondary text-[13px] font-bold uppercase tracking-[0.25em] mb-5;
+  }
+
+  .sub-title::before {
+    content: "";
+    @apply absolute left-0 top-1/2 -translate-y-1/2 w-6 h-[1.5px] bg-accent;
+  }
+
+  .section-padding {
+    @apply py-20 lg:py-24; /* 80px - 96px */
+  }
+
+  /* Grid & Card Standards */
+  .grid-standard {
+    @apply grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8;
+  }
+
+  .card-standard {
+    @apply p-6 lg:p-7 bg-white rounded-2xl border border-slate-100 shadow-sm transition-all duration-300;
+  }
+}
+
+/* Custom Utilities */
+.accent {
+  color: #fd4a18;
+}
+
+.text-gradient {
+  @apply bg-clip-text text-transparent bg-linear-to-r from-primary to-accent;
+}
+
+.bg-soft {
+  @apply bg-bg-light;
+}
+
+/* Animations */
+@keyframes zoomOut {
+  from {
+    transform: scale(1.1);
+  }
+
+  to {
+    transform: scale(1);
+  }
+}
+
+.anim-zoom-out {
+  animation: zoomOut 6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Internal Page Utility Overrides (Home page overrides these with !important) */
+.p-10, .p-12, .p-14, .p-16, .md\:p-14, .lg\:p-16, .lg\:p-20 {
+  padding: 24px !important;
+}
+
+.gap-8, .gap-10, .gap-12, .gap-16, .gap-20, .lg\:gap-10, .lg\:gap-16 {
+  gap: 24px !important;
+}
+
+@media (min-width: 1024px) {
+  .p-10, .p-12, .p-14, .p-16, .md\:p-14, .lg\:p-16 {
+    padding: 28px !important;
+  }
+  .gap-8, .gap-10, .gap-12, .gap-16, .gap-20 {
+    gap: 30px !important;
+  }
+}
+
+.hover-zoom-img img {
+  transition: transform 1000ms ease-out;
+}
+
+.hover-zoom-img:hover img {
+  transform: scale(1.1);
+}
+
+.hover-lift {
+  transition: all 500ms ease-out;
+}
+
+.hover-lift:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+  border-color: rgb(var(--primary));
+}
+
+.hover-solutek {
+  @apply transition-all duration-500 ease-[cubic-bezier(0.33,1,0.68,1)];
+}
+
+.hover-solutek:hover {
+  @apply -translate-y-[15px] shadow-solutek-hover border-accent/20 bg-white/95 scale-[1.02];
+}
+
+@keyframes navbarSlideDown {
+  from {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.animate-navbar-down {
+  animation: navbarSlideDown 0.4s ease-out forwards;
+}
+
+@keyframes float {
+
+  0%,
+  100% {
+    transform: translateY(0) rotate(0deg);
+  }
+
+  50% {
+    transform: translateY(-20px) rotate(5deg);
+  }
+}
+
+.anim-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+@keyframes float-slow {
+
+  0%,
+  100% {
+    transform: translate(0, 0);
+  }
+
+  50% {
+    transform: translate(15px, -15px);
+  }
+}
+
+.anim-float-slow {
+  animation: float-slow 10s ease-in-out infinite;
+}
+
+/* Antigravity 3D Utilities */
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+}
+
+/* Custom Keyframes for Professional Redesign */
+@keyframes spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-slow {
+  animation: spin-slow 12s linear infinite;
+}
+
+@keyframes shimmer {
+  0% {
+    transform: translateX(-100%) skewX(-12deg);
+  }
+
+  100% {
+    transform: translateX(200%) skewX(-12deg);
+  }
+}
+
+.animate-shimmer {
+  animation: shimmer 4s infinite;
+}
+
+@keyframes gradient {
+
+  0%,
+  100% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+.animate-gradient {
+  animation: gradient 10s ease infinite;
+}
+
+.bg-conic-accent {
+  background: conic-gradient(from 0deg, var(--color-accent), var(--color-primary), var(--color-accent));
+}
+
+@keyframes pulse-soft {
+
+  0%,
+  100% {
+    opacity: 0.1;
+    transform: scale(1);
+  }
+
+  50% {
+    opacity: 0.3;
+    transform: scale(1.15);
+  }
+}
+
+.anim-pulse-soft {
+  animation: pulse-soft 5s ease-in-out infinite;
+}
+
+/* Antigravity 3D Utilities */
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+}

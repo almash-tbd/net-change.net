@@ -1,0 +1,99 @@
+@import '../styles/variables';
+
+.services {
+  padding: 120px 0;
+  background-color: $light;
+
+  .header {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 60px;
+
+    .sub-title {
+      color: $primary;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      margin-bottom: 15px;
+      display: block;
+    }
+
+    h2 {
+      font-size: 50px;
+      margin-bottom: 20px;
+
+      @media (max-width: 767px) {
+        font-size: 35px;
+      }
+    }
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+
+    @media (max-width: 991px) {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    @media (max-width: 575px) {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .card {
+    background-color: $white;
+    padding: 50px 40px;
+    border-radius: 10px;
+    box-shadow: $shadow-sm;
+    transition: $transition-base;
+    position: relative;
+    overflow: hidden;
+
+    &:hover {
+      box-shadow: $shadow-lg;
+      transform: translateY(-5px);
+
+      .icon-box {
+        background-color: $primary;
+        color: $white;
+      }
+
+      .read-more {
+        color: $primary;
+      }
+    }
+
+    .icon-box {
+      width: 70px;
+      height: 70px;
+      background-color: $light;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: $primary;
+      margin-bottom: 30px;
+      transition: $transition-base;
+    }
+
+    h3 {
+      font-size: 24px;
+      margin-bottom: 20px;
+    }
+
+    p {
+      margin-bottom: 25px;
+    }
+
+    .read-more {
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: $heading;
+      transition: $transition-base;
+    }
+  }
+}

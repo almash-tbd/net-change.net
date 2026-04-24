@@ -1,0 +1,123 @@
+@import '../styles/variables';
+
+.about {
+  position: relative;
+  background-color: $white;
+  padding: 120px 0;
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 80px;
+    align-items: center;
+
+    @media (max-width: 991px) {
+      grid-template-columns: 1fr;
+      gap: 50px;
+    }
+  }
+
+  .image-box {
+    position: relative;
+
+    .main-img {
+      border-radius: 15px;
+      box-shadow: $shadow-lg;
+    }
+
+    .sub-img {
+      position: absolute;
+      bottom: -30px;
+      right: -30px;
+      width: 50%;
+      border-radius: 15px;
+      border: 8px solid $white;
+      box-shadow: $shadow-md;
+
+      @media (max-width: 767px) {
+        display: none;
+      }
+    }
+  }
+
+  .content {
+    .sub-title {
+      color: $primary;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      display: block;
+      margin-bottom: 15px;
+      font-size: 14px;
+    }
+
+    h2 {
+      font-size: 50px;
+      margin-bottom: 30px;
+
+      @media (max-width: 767px) {
+        font-size: 35px;
+      }
+
+      span {
+        color: $primary;
+      }
+    }
+
+    p {
+      margin-bottom: 40px;
+    }
+
+    .features-list {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      margin-bottom: 40px;
+
+      @media (max-width: 575px) {
+        grid-template-columns: 1fr;
+      }
+
+      .feature-item {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        font-weight: 700;
+        color: $heading;
+
+        .icon {
+          color: $primary;
+          width: 20px;
+          height: 20px;
+        }
+      }
+    }
+
+    .about-info {
+      display: flex;
+      align-items: center;
+      gap: 30px;
+      padding-top: 30px;
+      border-top: 1px solid rgba($text, 0.1);
+
+      .info-card {
+        text-align: center;
+        
+        .value {
+          font-size: 30px;
+          font-weight: 800;
+          color: $primary;
+          display: block;
+          margin-bottom: 5px;
+        }
+
+        .label {
+          font-size: 14px;
+          font-weight: 600;
+          color: $text;
+          text-transform: uppercase;
+        }
+      }
+    }
+  }
+}

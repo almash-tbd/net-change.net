@@ -1,0 +1,94 @@
+@import 'variables';
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: $font-body;
+  font-size: $font-size-base;
+  line-height: $line-height-base;
+  color: $text;
+  background-color: $white;
+  -webkit-font-smoothing: antialiased;
+  font-weight: 500; // Increased weight for light theme readability
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: $font-primary;
+  color: $heading;
+  font-weight: 900; // Ultra-bold
+  font-style: italic; // Signature Stitch style
+  text-transform: uppercase; // Corporate premium feel
+  letter-spacing: -0.05em; // Tracking-tighter
+  line-height: 1.1;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: $transition-base;
+}
+
+ul {
+  list-style: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.container-custom {
+  max-width: $container-max-width;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+.section-padding {
+  padding: $section-padding;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 15px 35px;
+  border-radius: 5px;
+  font-weight: 700;
+  transition: $transition-base;
+  cursor: pointer;
+  border: none;
+  font-family: $font-primary;
+
+  &-primary {
+    background-color: $primary;
+    color: $white;
+    &:hover {
+      background-color: $heading;
+    }
+  }
+
+  &-accent {
+    background-color: $accent;
+    color: $white;
+    &:hover {
+      background-color: $heading;
+    }
+  }
+
+  &-white {
+    background-color: $white;
+    color: $heading;
+    &:hover {
+      background-color: $primary;
+      color: $white;
+    }
+  }
+}

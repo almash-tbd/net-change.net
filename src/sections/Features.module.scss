@@ -1,0 +1,121 @@
+@import '../styles/variables';
+
+.features {
+  padding: 120px 0;
+  background-color: $white;
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 80px;
+    align-items: center;
+
+    @media (max-width: 991px) {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .content {
+    .sub-title {
+      color: $primary;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      margin-bottom: 15px;
+      display: block;
+    }
+
+    h2 {
+      font-size: 50px;
+      margin-bottom: 30px;
+    }
+
+    p {
+      margin-bottom: 40px;
+    }
+
+    .feature-boxes {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 30px;
+
+      @media (max-width: 575px) {
+        grid-template-columns: 1fr;
+      }
+
+      .box {
+        background-color: $light;
+        padding: 30px;
+        border-radius: 10px;
+        transition: $transition-base;
+
+        &:hover {
+          background-color: $primary;
+          color: $white;
+
+          h4 { color: $white; }
+          .icon { background-color: rgba($white, 0.2); color: $white; }
+        }
+
+        .icon {
+          width: 50px;
+          height: 50px;
+          background-color: rgba($primary, 0.1);
+          color: $primary;
+          border-radius: 8px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          margin-bottom: 20px;
+          transition: $transition-base;
+        }
+
+        h4 {
+          font-size: 20px;
+          margin-bottom: 15px;
+          transition: $transition-base;
+        }
+
+        p {
+          font-size: 14px;
+          margin-bottom: 0;
+          color: inherit;
+        }
+      }
+    }
+  }
+
+  .image-box {
+    position: relative;
+    
+    .main-img {
+      border-radius: 20px;
+      box-shadow: $shadow-lg;
+    }
+
+    .experience-badge {
+      position: absolute;
+      top: 50px;
+      left: -40px;
+      background-color: $primary;
+      color: $white;
+      padding: 30px;
+      border-radius: 15px;
+      text-align: center;
+      box-shadow: $shadow-md;
+
+      .years {
+        font-size: 40px;
+        font-weight: 800;
+        display: block;
+        line-height: 1;
+      }
+
+      .text {
+        font-size: 14px;
+        font-weight: 700;
+        text-transform: uppercase;
+      }
+    }
+  }
+}

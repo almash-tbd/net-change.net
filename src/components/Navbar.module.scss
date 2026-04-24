@@ -1,0 +1,246 @@
+@import '../styles/variables';
+
+.top-bar {
+  background-color: $heading;
+  color: $white;
+  padding: 10px 0;
+  font-size: 14px;
+  border-bottom: 1px solid rgba($white, 0.1);
+
+  @media (max-width: 991px) {
+    display: none;
+  }
+
+  .container {
+    max-width: $container-max-width;
+    margin: 0 auto;
+    padding: 0 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .info {
+    display: flex;
+    gap: 30px;
+    
+    .item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: rgba($white, 0.8);
+
+      .icon {
+        color: $primary;
+      }
+    }
+  }
+
+  .socials {
+    display: flex;
+    gap: 20px;
+    
+    a {
+      color: rgba($white, 0.8);
+      &:hover { color: $primary; }
+    }
+  }
+}
+
+.navbar {
+  position: fixed;
+  top: 45px;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  height: $navbar-height;
+  display: flex;
+  align-items: center;
+  transition: $transition-base;
+  padding: 0 15px;
+
+  @media (max-width: 991px) {
+    top: 0;
+  }
+
+  &.scrolled {
+    background-color: $white;
+    box-shadow: $shadow-md;
+    height: 80px;
+    top: 0;
+
+    .nav-link {
+      color: $heading;
+    }
+
+    .logo-text {
+      color: $heading;
+    }
+
+    .mobile-toggle {
+      color: $heading;
+    }
+  }
+
+  .container {
+    max-width: $container-max-width;
+    margin: 0 auto;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    
+    &-icon {
+      width: 40px;
+      height: 40px;
+      background-color: $primary;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: $white;
+      font-weight: 700;
+      font-size: 20px;
+    }
+
+    &-text {
+      font-size: 28px;
+      font-weight: 800;
+      color: $white;
+      transition: $transition-base;
+    }
+  }
+
+  .nav-menu {
+    display: flex;
+    gap: 35px;
+    align-items: center;
+
+    @media (max-width: 991px) {
+      display: none;
+    }
+
+    .navItemWrapper {
+      position: relative;
+    }
+
+    .dropdownTrigger {
+      cursor: pointer;
+    }
+  }
+
+  .nav-link {
+    color: $white;
+    font-weight: 600;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    transition: $transition-base;
+    position: relative;
+    text-decoration: none;
+
+    &.active, &:hover {
+      color: $primary;
+    }
+
+    .icon-down {
+      width: 14px;
+      height: 14px;
+      transition: transform 0.3s ease;
+      &.rotate {
+        transform: rotate(180deg);
+      }
+    }
+  }
+
+  .dropdown-menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 250px;
+    background-color: $white;
+    box-shadow: $shadow-lg;
+    border-radius: 0 0 8px 8px;
+    padding: 15px 0;
+    display: flex;
+    flex-direction: column;
+    margin-top: 20px;
+    z-index: 1001;
+
+    .dropdown-item {
+      padding: 12px 25px;
+      color: $heading;
+      font-weight: 500;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      transition: $transition-base;
+
+      &:hover {
+        background-color: rgba($primary, 0.05);
+        color: $primary;
+      }
+
+      .item-icon {
+        color: $primary;
+        width: 18px;
+        height: 18px;
+      }
+    }
+  }
+
+  .mobileMenu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background-color: $white;
+    box-shadow: $shadow-lg;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+
+    .mobileLink {
+      color: $heading;
+      font-weight: 600;
+      text-decoration: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .mobileSubMenu {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      padding-left: 20px;
+      margin-top: 10px;
+      
+      a {
+        color: $text;
+        text-decoration: none;
+        font-size: 15px;
+      }
+    }
+  }
+
+  .mobile-toggle {
+    display: none;
+    color: $white;
+    cursor: pointer;
+
+    @media (max-width: 991px) {
+      display: block;
+    }
+  }
+}
