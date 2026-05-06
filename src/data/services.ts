@@ -90,14 +90,14 @@ export const services: Service[] = [
     ],
     testimonials: [
       {
-        name: "Sanya Malhotra",
-        role: "CTO, TechVision",
+        name: "S. Malhotra",
+        role: "CTO",
         avatar: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=400&h=400",
         content: "The web platform Net-Change built for us handled a 500% traffic spike during our product launch without a single hitch."
       },
       {
-        name: "Devansh Gupta",
-        role: "Marketing Director, GlobalReach",
+        name: "D. Gupta",
+        role: "Marketing Director",
         avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=400&h=400",
         content: "Our search rankings improved by 300% in just three months after migrating to the high-performance site they developed."
       }
@@ -161,8 +161,8 @@ export const services: Service[] = [
     ],
     testimonials: [
       {
-        name: "Manish Malhotra",
-        role: "Head of Operations, LogisticsPro",
+        name: "M. Malhotra",
+        role: "Head of Operations",
         avatar: "https://images.unsplash.com/photo-1531384441138-2736e62e0919?auto=format&fit=crop&w=400&h=400",
         content: "The mobile app Net-Change built has become our #1 revenue generator within 6 months."
       }
@@ -191,13 +191,12 @@ export const services: Service[] = [
     whyChooseUs: [
       { title: "Pixel Perfection", desc: "Every design is audited for visual balance and aesthetic excellence.", icon: Layout },
       { title: "User Behavior Insights", desc: "We use eye-tracking and heatmaps to drive your UI architecture.", icon: Search },
-      { title: "Design System Experts", desc: "Get a scalable UI library that grows with your multi-product ecosystem.", icon: Settings },
-      { title: "Accessible to All", desc: "Inclusive designs that strictly follow WCAG 2.1 global standards.", icon: Users }
+      { title: "Design System Experts", desc: "Get a scalable UI library that grows with your multi-product ecosystem.", icon: Settings }
     ],
     testimonials: [
       {
-        name: "Esha Deol",
-        role: "Creative Director, BrandFlow",
+        name: "E. Deol",
+        role: "Creative Director",
         avatar: "https://images.unsplash.com/photo-1531123897727-8f129e16fdad?auto=format&fit=crop&w=400&h=400",
         content: "Net-Change didn't just design an app; they designed a feeling. Our NPS score has doubled."
       }
@@ -214,7 +213,6 @@ export const services: Service[] = [
       "New Product MVP Design"
     ],
     faqs: [
-      { q: "Do you follow accessibility standards?", a: "We strictly adhere to WCAG 2.1 guidelines to ensure inclusive design for all users." },
       { q: "Can you build a design system for us?", a: "Absolutely. We specialize in creating scalable systems that maintain consistency across all products." }
     ]
   },
@@ -246,8 +244,8 @@ export const services: Service[] = [
     ],
     testimonials: [
       {
-        name: "Rohan Sharma",
-        role: "Supply Chain Manager, RetailHub",
+        name: "R. Sharma",
+        role: "Supply Chain Manager",
         avatar: "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&w=400&h=400",
         content: "Migrating to the cloud with Net-Change reduced our hosting costs by 35% in the first quarter."
       }
@@ -296,8 +294,8 @@ export const services: Service[] = [
     ],
     testimonials: [
       {
-        name: "Lakshmi Nair",
-        role: "Project Manager, BuildIt",
+        name: "L. Nair",
+        role: "Project Manager",
         avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=400&h=400",
         content: "Net-Change transformed our deployment cycle from months to minutes. Truly life-changing for our engineers."
       }
@@ -329,8 +327,7 @@ export const services: Service[] = [
     features: [
       "Penetration Testing & Red Teaming",
       "Managed Detection & Response (MDR)",
-      "Identity & Access Management (IAM)",
-      "Compliance Auditing (GDPR/HIPAA)"
+      "Identity & Access Management (IAM)"
     ],
     process: [
       { title: "Risk Assessment", desc: "Identifying vulnerabilities and potential threat vectors." },
@@ -346,8 +343,8 @@ export const services: Service[] = [
     ],
     testimonials: [
       {
-        name: "James Wilson",
-        role: "CEO, Innovate Corp",
+        name: "J. Verma",
+        role: "CEO",
         avatar: "https://i.pravatar.cc/150?u=james",
         content: "Working with Net-Change has been the best strategic decision our company made this year."
       }
@@ -355,7 +352,6 @@ export const services: Service[] = [
     benefits: [
       "Minimized Legal & Financial Risk",
       "Enhanced Client Trust",
-      "Regulatory Compliance",
       "Protection of IP and Core Assets"
     ],
     useCases: [
@@ -396,8 +392,8 @@ export const services: Service[] = [
     ],
     testimonials: [
       {
-        name: "James Wilson",
-        role: "CEO, Innovate Corp",
+        name: "J. Verma",
+        role: "CEO",
         avatar: "https://i.pravatar.cc/150?u=james",
         content: "Working with Net-Change has been the best strategic decision our company made this year."
       }
@@ -446,8 +442,8 @@ export const services: Service[] = [
     ],
     testimonials: [
       {
-        name: "James Wilson",
-        role: "CEO, Innovate Corp",
+        name: "J. Verma",
+        role: "CEO",
         avatar: "https://i.pravatar.cc/150?u=james",
         content: "Working with Net-Change has been the best strategic decision our company made this year."
       }
@@ -496,8 +492,8 @@ export const services: Service[] = [
     ],
     testimonials: [
       {
-        name: "James Wilson",
-        role: "CEO, Innovate Corp",
+        name: "J. Verma",
+        role: "CEO",
         avatar: "https://i.pravatar.cc/150?u=james",
         content: "Working with Net-Change has been the best strategic decision our company made this year."
       }
@@ -546,8 +542,8 @@ export const services: Service[] = [
     ],
     testimonials: [
       {
-        name: "James Wilson",
-        role: "CEO, Innovate Corp",
+        name: "J. Verma",
+        role: "CEO",
         avatar: "https://i.pravatar.cc/150?u=james",
         content: "Working with Net-Change has been the best strategic decision our company made this year."
       }
@@ -596,8 +592,8 @@ export const services: Service[] = [
     ],
     testimonials: [
       {
-        name: "James Wilson",
-        role: "CEO, Innovate Corp",
+        name: "J. Verma",
+        role: "CEO",
         avatar: "https://i.pravatar.cc/150?u=james",
         content: "Working with Net-Change has been the best strategic decision our company made this year."
       }
@@ -646,8 +642,8 @@ export const services: Service[] = [
     ],
     testimonials: [
       {
-        name: "James Wilson",
-        role: "CEO, Innovate Corp",
+        name: "J. Verma",
+        role: "CEO",
         avatar: "https://i.pravatar.cc/150?u=james",
         content: "Working with Net-Change has been the best strategic decision our company made this year."
       }
@@ -696,8 +692,8 @@ export const services: Service[] = [
     ],
     testimonials: [
       {
-        name: "James Wilson",
-        role: "CEO, Innovate Corp",
+        name: "J. Verma",
+        role: "CEO",
         avatar: "https://i.pravatar.cc/150?u=james",
         content: "Working with Net-Change has been the best strategic decision our company made this year."
       }
@@ -710,8 +706,7 @@ export const services: Service[] = [
     ],
     useCases: [
       "Launching a New Mobile App",
-      "Major Feature Regression",
-      "Compliance Testing for Finance"
+      "Major Feature Regression"
     ],
     faqs: [
       { q: "Manual vs Automated?", a: "We recommend Automated for repetitive regressions and Manual for UX/Exploratory tasks." },
@@ -741,13 +736,12 @@ export const services: Service[] = [
     whyChooseUs: [
       { title: "Conversion Optimized", desc: "Every flow is tested for maximum checkout completion and minimal friction.", icon: ShoppingCart },
       { title: "Global Scale", desc: "Stores designed to handle peak traffic during Black Friday and flash sales.", icon: Zap },
-      { title: "Seamless Sync", desc: "Real-time integration with your ERP, warehouse, and shipping providers.", icon: RefreshCw },
-      { title: "Trusted Security", desc: "PCI-DSS compliant architectures to ensure customer trust and safety.", icon: Shield }
+      { title: "Seamless Sync", desc: "Real-time integration with your ERP, warehouse, and shipping providers.", icon: RefreshCw }
     ],
     testimonials: [
       {
-        name: "Sunita Rao",
-        role: "VP of Engineering, CloudCore",
+        name: "S. Rao",
+        role: "VP of Engineering",
         avatar: "https://images.unsplash.com/photo-1502685104226-ee32379fefbe?auto=format&fit=crop&w=400&h=400",
         content: "Our site speed improved by 60%, leading to a direct 25% increase in mobile conversions."
       }
@@ -764,8 +758,7 @@ export const services: Service[] = [
       "B2B Wholesale Portals"
     ],
     faqs: [
-      { q: "Custom or Shopify?", a: "Shopify is great for quick launches; Custom is better for unique brand experiences or complex logic." },
-      { q: "Do you handle payment security?", a: "Yes, all our builds are PCI-DSS compliant to ensure customer safety." }
+      { q: "Custom or Shopify?", a: "Shopify is great for quick launches; Custom is better for unique brand experiences or complex logic." }
     ]
   },
   {
@@ -796,8 +789,8 @@ export const services: Service[] = [
     ],
     testimonials: [
       {
-        name: "Tarun Khanna",
-        role: "Digital Transformation Lead, FutureOps",
+        name: "T. Khanna",
+        role: "Digital Transformation Lead",
         avatar: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=400&h=400",
         content: "Digital transformation with Net-Change helped us scale our operations without doubling our headcount."
       }

@@ -118,12 +118,12 @@ export default function ServiceDetailPage() {
         <div className="container mx-auto">
           <div className="grid lg:grid-cols-2 gap-16 items-start">
             <div className="sticky top-32">
-              <h2 className="text-xs font-black text-orange-500 uppercase tracking-[0.4em] mb-6 flex items-center gap-4">
-                <div className="w-10 h-[1.5px] bg-orange-500" />
+              <h2 className="text-xs font-black text-accent uppercase tracking-[0.4em] mb-6 flex items-center gap-4">
+                <div className="w-10 h-[1.5px] bg-accent" />
                 Overview
               </h2>
               <h3 className="text-4xl md:text-5xl font-extrabold text-slate-950 leading-[1.1] tracking-tighter">
-                Engineering <br/> <span className="italic text-slate-400">excellence</span> for the digital <span className="text-orange-500">core.</span>
+                Engineering <br/> <span className="italic text-slate-400">excellence</span> for the digital <span className="text-accent">core.</span>
               </h3>
             </div>
             <div className="space-y-6">
@@ -142,9 +142,9 @@ export default function ServiceDetailPage() {
       <section className="py-24 px-6 sm:px-10 lg:px-20 bg-slate-50">
         <div className="container mx-auto">
           <div className="max-w-2xl mb-16">
-            <h2 className="text-xs font-black text-orange-500 uppercase tracking-[0.4em] mb-6">Capabilities</h2>
+            <h2 className="text-xs font-black text-accent uppercase tracking-[0.4em] mb-6">Capabilities</h2>
             <h3 className="text-4xl md:text-5xl font-extrabold text-slate-950 leading-[1.1] tracking-tighter uppercase">
-              Key <span className="text-orange-500">Offerings</span>
+              Key <span className="text-accent">Offerings</span>
             </h3>
           </div>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -154,10 +154,10 @@ export default function ServiceDetailPage() {
                 whileHover={{ y: -10 }}
                 className="p-10 bg-white rounded-3xl border border-slate-200 shadow-sm hover:shadow-xl transition-all duration-500 group"
               >
-                <div className="w-14 h-14 bg-slate-50 rounded-2xl flex items-center justify-center text-orange-500 mb-8 border border-slate-100 group-hover:bg-orange-500 group-hover:text-white transition-colors duration-500">
+                <div className="w-14 h-14 bg-slate-50 rounded-2xl flex items-center justify-center text-accent mb-8 border border-slate-100 group-hover:bg-accent group-hover:text-white transition-colors duration-500">
                   <CheckCircle2 size={24} />
                 </div>
-                <h4 className="text-xl font-bold text-slate-950 mb-4 group-hover:text-orange-600 transition-colors uppercase tracking-tight">{offering}</h4>
+                <h4 className="text-xl font-bold text-slate-950 mb-4 group-hover:text-accent transition-colors uppercase tracking-tight">{offering}</h4>
                 <p className="text-base text-slate-500 leading-relaxed">
                   Tailored integration and high-performance execution for {offering.toLowerCase()} requirements.
                 </p>
@@ -171,9 +171,9 @@ export default function ServiceDetailPage() {
       <section className="py-24 px-6 sm:px-10 lg:px-20 bg-white overflow-hidden">
         <div className="container mx-auto">
           <div className="text-center max-w-3xl mx-auto mb-20">
-            <h2 className="text-xs font-black text-orange-500 uppercase tracking-[0.4em] mb-6">Methodology</h2>
+            <h2 className="text-xs font-black text-accent uppercase tracking-[0.4em] mb-6">Methodology</h2>
             <h3 className="text-4xl md:text-5xl font-extrabold text-slate-950 leading-[1.1] tracking-tighter uppercase">
-              Strategic <span className="text-orange-500 italic">Workflow</span>
+              Strategic <span className="text-accent italic">Workflow</span>
             </h3>
           </div>
           <div className="relative">
@@ -183,12 +183,12 @@ export default function ServiceDetailPage() {
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-8 relative z-10">
               {processSteps.map((step, idx) => (
                 <div key={idx} className="flex flex-col items-center text-center group">
-                  <div className="w-20 h-20 rounded-full bg-white border-2 border-slate-100 flex items-center justify-center text-slate-400 mb-8 shadow-sm group-hover:border-orange-500 group-hover:text-orange-500 transition-all duration-500">
+                  <div className="w-20 h-20 rounded-full bg-white border-2 border-slate-100 flex items-center justify-center text-slate-400 mb-8 shadow-sm group-hover:border-accent group-hover:text-accent transition-all duration-500">
                     <step.icon size={28} />
                   </div>
                   <h4 className="text-base font-black text-slate-950 uppercase tracking-tight mb-3">{step.title}</h4>
                   <p className="text-sm text-slate-500 leading-relaxed px-4">{step.desc}</p>
-                  <div className="mt-6 text-xs font-black text-slate-200 group-hover:text-orange-200 transition-colors">0{idx+1}</div>
+                  <div className="mt-6 text-xs font-black text-slate-200 group-hover:text-accent/30 transition-colors">0{idx+1}</div>
                 </div>
               ))}
             </div>
@@ -201,9 +201,9 @@ export default function ServiceDetailPage() {
         <div className="container mx-auto">
           <div className="grid lg:grid-cols-2 gap-20 items-center">
             <div>
-              <h2 className="text-xs font-black text-orange-500 uppercase tracking-[0.4em] mb-6">Stack</h2>
+              <h2 className="text-xs font-black text-accent uppercase tracking-[0.4em] mb-6">Stack</h2>
               <h3 className="text-4xl md:text-6xl font-bold mb-10 leading-[1] uppercase tracking-tighter">
-                Modern <br/> <span className="text-orange-500 italic">Technologies</span>
+                Modern <br/> <span className="text-accent italic">Technologies</span>
               </h3>
               <p className="text-slate-400 text-lg leading-relaxed max-w-md">
                 We leverage the industry's most robust and scalable technologies to build future-proof solutions.
@@ -215,8 +215,8 @@ export default function ServiceDetailPage() {
                   <h4 className="text-[10px] font-black text-slate-500 uppercase tracking-[0.4em] mb-6">{cat}</h4>
                   <div className="flex flex-wrap gap-3">
                     {techStack.filter(t => t.category === cat).map((tech, i) => (
-                      <div key={i} className="px-5 py-2.5 bg-white/5 border border-white/10 rounded-xl hover:bg-orange-500 hover:border-orange-500 transition-all duration-500 flex items-center gap-3">
-                        <Terminal size={14} className="text-orange-500" />
+                      <div key={i} className="px-5 py-2.5 bg-white/5 border border-white/10 rounded-xl hover:bg-accent hover:border-accent transition-all duration-500 flex items-center gap-3">
+                        <Terminal size={14} className="text-accent" />
                         <span className="text-xs font-bold uppercase tracking-widest">{tech.name}</span>
                       </div>
                     ))}
@@ -232,7 +232,7 @@ export default function ServiceDetailPage() {
       <section className="py-24 px-6 sm:px-10 lg:px-20 bg-white">
         <div className="container mx-auto">
           <div className="text-center max-w-3xl mx-auto mb-20">
-            <h2 className="text-xs font-black text-orange-500 uppercase tracking-[0.4em] mb-6">Scenarios</h2>
+            <h2 className="text-xs font-black text-accent uppercase tracking-[0.4em] mb-6">Scenarios</h2>
             <h3 className="text-4xl md:text-5xl font-extrabold text-slate-950 leading-[1.1] tracking-tighter uppercase">
               Real-World <span className="text-slate-400">Applications</span>
             </h3>
@@ -268,8 +268,8 @@ export default function ServiceDetailPage() {
               <div className="grid grid-cols-1 gap-10">
                 {benefits.map((benefit, idx) => (
                   <div key={idx} className="flex gap-8 group">
-                    <div className="w-16 h-16 rounded-2xl bg-white shadow-sm flex flex-col items-center justify-center border border-slate-100 shrink-0 group-hover:bg-orange-500 group-hover:text-white transition-all duration-500">
-                       <Zap size={24} className={idx % 2 === 0 ? "text-orange-500 group-hover:text-white" : "text-slate-400 group-hover:text-white"} />
+                    <div className="w-16 h-16 rounded-2xl bg-white shadow-sm flex flex-col items-center justify-center border border-slate-100 shrink-0 group-hover:bg-accent group-hover:text-white transition-all duration-500">
+                       <Zap size={24} className={idx % 2 === 0 ? "text-accent group-hover:text-white" : "text-slate-400 group-hover:text-white"} />
                     </div>
                     <div>
                       <h4 className="text-xl font-bold text-slate-950 mb-2 uppercase tracking-tight">{benefit.title}</h4>
@@ -280,14 +280,14 @@ export default function ServiceDetailPage() {
               </div>
             </div>
             <div className="order-1 lg:order-2">
-              <h2 className="text-xs font-black text-orange-500 uppercase tracking-[0.4em] mb-6">Value</h2>
+              <h2 className="text-xs font-black text-accent uppercase tracking-[0.4em] mb-6">Value</h2>
               <h3 className="text-4xl md:text-6xl font-extrabold text-slate-950 leading-[1] uppercase tracking-tighter mb-8">
-                Core <br/> <span className="text-orange-500 italic">Advantages.</span>
+                Core <br/> <span className="text-accent italic">Advantages.</span>
               </h3>
               <p className="text-lg text-slate-600 leading-relaxed mb-10 max-w-md">
                 Choosing Net-MD means investing in a partnership that prioritizes your project's long-term viability and performance.
               </p>
-              <div className="w-20 h-1 bg-orange-500" />
+              <div className="w-20 h-1 bg-accent" />
             </div>
           </div>
         </div>
@@ -299,12 +299,12 @@ export default function ServiceDetailPage() {
           <div className="container mx-auto">
             <div className="flex flex-col md:flex-row items-end justify-between mb-16 gap-8">
               <div className="max-w-2xl">
-                <h2 className="text-xs font-black text-orange-500 uppercase tracking-[0.4em] mb-6">Portfolio</h2>
+                <h2 className="text-xs font-black text-accent uppercase tracking-[0.4em] mb-6">Portfolio</h2>
                 <h3 className="text-4xl md:text-5xl font-extrabold text-slate-950 leading-[1.1] tracking-tighter uppercase">
-                  Related <span className="text-orange-500">Success Stories</span>
+                  Related <span className="text-accent">Success Stories</span>
                 </h3>
               </div>
-              <Link href="/projects" className="group flex items-center gap-4 text-xs font-black uppercase tracking-[0.3em] text-slate-950 hover:text-orange-500 transition-colors pb-2 border-b-2 border-slate-100 hover:border-orange-500">
+              <Link href="/projects" className="group flex items-center gap-4 text-xs font-black uppercase tracking-[0.3em] text-slate-950 hover:text-accent transition-colors pb-2 border-b-2 border-slate-100 hover:border-accent">
                 All Projects <ArrowRight size={16} />
               </Link>
             </div>
@@ -322,7 +322,7 @@ export default function ServiceDetailPage() {
         <div className="container mx-auto">
           <div className="max-w-4xl mx-auto">
             <div className="text-center mb-20">
-              <h2 className="text-xs font-black text-orange-500 uppercase tracking-[0.4em] mb-6">Intelligence</h2>
+              <h2 className="text-xs font-black text-accent uppercase tracking-[0.4em] mb-6">Intelligence</h2>
               <h3 className="text-4xl md:text-5xl font-extrabold text-slate-950 leading-[1.1] tracking-tighter uppercase">
                 Common <span className="text-slate-400">Questions</span>
               </h3>
@@ -342,12 +342,12 @@ export default function ServiceDetailPage() {
         <div className="container mx-auto">
           <div className="bg-slate-950 rounded-[4rem] p-12 md:p-24 text-center relative overflow-hidden group">
             {/* Animated BG elements */}
-            <div className="absolute top-0 right-0 w-1/3 h-full bg-linear-to-l from-orange-500/10 to-transparent skew-x-12 translate-x-20" />
-            <div className="absolute bottom-0 left-0 w-1/3 h-full bg-linear-to-r from-orange-500/5 to-transparent -skew-x-12 -translate-x-20" />
+            <div className="absolute top-0 right-0 w-1/3 h-full bg-linear-to-l from-accent/10 to-transparent skew-x-12 translate-x-20" />
+            <div className="absolute bottom-0 left-0 w-1/3 h-full bg-linear-to-r from-accent/5 to-transparent -skew-x-12 -translate-x-20" />
             
             <div className="relative z-10">
               <h2 className="text-4xl md:text-6xl font-bold text-white uppercase tracking-tighter leading-tight mb-10">
-                Ready to <span className="text-orange-500 italic">Architect</span> Your <br/> Next Breakthrough?
+                Ready to <span className="text-accent italic">Architect</span> Your <br/> Next Breakthrough?
               </h2>
               <p className="text-slate-400 text-lg md:text-xl leading-relaxed mb-16 max-w-2xl mx-auto">
                 Join forces with our elite engineering teams to modernize your core logic and drive rapid digital growth.
@@ -355,7 +355,7 @@ export default function ServiceDetailPage() {
               <div className="flex flex-col sm:flex-row items-center justify-center gap-8">
                 <Link 
                   href="/contact" 
-                  className="w-full sm:w-auto px-10 py-5 bg-orange-500 text-white font-black uppercase tracking-widest rounded-2xl hover:bg-white hover:text-orange-600 transition-all duration-500 shadow-2xl shadow-orange-500/20"
+                  className="w-full sm:w-auto px-10 py-5 bg-accent text-white font-black uppercase tracking-widest rounded-2xl hover:bg-white hover:text-accent transition-all duration-500 shadow-2xl shadow-accent/20"
                 >
                   Start Consultation
                 </Link>
@@ -384,10 +384,10 @@ function FAQItem({ question, answer }: { question: string; answer: string }) {
         onClick={() => setIsOpen(!isOpen)}
         className="w-full p-6 md:p-8 flex items-center justify-between text-left group"
       >
-        <span className="text-lg md:text-xl font-bold text-slate-950 group-hover:text-orange-500 transition-colors uppercase tracking-tight">
+        <span className="text-lg md:text-xl font-bold text-slate-950 group-hover:text-accent transition-colors uppercase tracking-tight">
           {question}
         </span>
-        <div className={`w-10 h-10 rounded-full flex items-center justify-center transition-all duration-500 ${isOpen ? 'bg-orange-500 text-white rotate-180' : 'bg-slate-50 text-slate-400'}`}>
+        <div className={`w-10 h-10 rounded-full flex items-center justify-center transition-all duration-500 ${isOpen ? 'bg-accent text-white rotate-180' : 'bg-slate-50 text-slate-400'}`}>
           {isOpen ? <Minus size={20} /> : <Plus size={20} />}
         </div>
       </button>

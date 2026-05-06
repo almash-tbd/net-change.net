@@ -1,12 +1,12 @@
 {
-  "name": "it-company",
+  "name": "net-change",
   "version": "0.1.0",
   "private": true,
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start",
-    "lint": "eslint"
+    "preview": "npx serve@latest out",
+    "lint": "next lint"
   },
   "dependencies": {
     "clsx": "^2.1.1",

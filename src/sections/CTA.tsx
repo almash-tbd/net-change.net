@@ -32,7 +32,7 @@ export const CTA = () => {
             </h2>
             
             <p className="text-white/60 text-base md:text-lg leading-relaxed max-w-2xl mx-auto mb-12 font-medium">
-              Join 500+ global enterprises that trust Net-Change for technical depth, 24/7 security, and cloud innovation.
+              Join 100+ global enterprises that trust Net-Change for technical depth and cloud innovation.
             </p>
 
             <div className="flex justify-center">

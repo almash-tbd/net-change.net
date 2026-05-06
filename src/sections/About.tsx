@@ -55,7 +55,7 @@ export const About = () => {
 
             {/* Experience Badge (Preserved from original) */}
             <div
-              className="absolute -bottom-8 -right-8 bg-heading p-10 rounded-2xl text-white shadow-premium-lg z-20 hidden md:block border-8 border-white group"
+              className="absolute -bottom-8 right-4 md:right-8 lg:right-0 xl:-right-8 bg-heading p-6 md:p-8 rounded-2xl text-white shadow-premium-lg z-20 hidden md:block border-8 border-white group"
             >
               <div className="text-4xl font-black mb-1 text-primary italic tracking-tighter">
                 <Counter to={15} />+

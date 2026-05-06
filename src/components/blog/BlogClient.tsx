@@ -157,7 +157,7 @@ export const BlogClient = ({ post }: { post: BlogPost }) => {
                         <p className="text-accent text-[10px] font-bold uppercase tracking-widest mt-1">{post.authorRole}</p>
                       </div>
                     </div>
-                    <p className="text-secondary text-sm leading-relaxed mb-6">
+                    <p className="text-slate-900 text-sm leading-relaxed mb-6">
                       Specializing in high-performance digital architectures and enterprise-scale innovation paradigms for global industry leaders.
                     </p>
                     <div className="flex gap-4 border-t border-gray-100 pt-6">

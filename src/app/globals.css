@@ -1,10 +1,10 @@
 @import "tailwindcss";
 
 @theme {
-  --color-primary: #FD4A18;
-  --color-accent: #FD4A18;
-  --color-secondary: #003566;
-  --color-heading: #001D3D;
+  --color-primary: #000000;
+  --color-accent: #C4951A;
+  --color-secondary: #A67B10;
+  --color-heading: #000000;
   --color-text: #475569;
   --color-text-muted: #94A3B8;
   --color-bg-base: #FFFFFF;
@@ -103,7 +103,7 @@
 
 /* Custom Utilities */
 .accent {
-  color: #fd4a18;
+  color: #C4951A;
 }
 
 .text-gradient {

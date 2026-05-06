@@ -4,7 +4,6 @@ import { About } from "@/sections/About";
 import { Projects } from "@/sections/Projects";
 import { Testimonials } from "@/sections/Testimonials";
 import { ProcessSection } from "@/sections/ProcessSection";
-import { Team } from "@/sections/Team";
 import { Blog } from "@/sections/Blog";
 import { CTA } from "@/sections/CTA";
 import { Stats } from "@/sections/Stats";
@@ -42,10 +41,6 @@ export default function Home() {
       
       <ClientReveal delay={0.3}>
         <ProcessSection />
-      </ClientReveal>
-      
-      <ClientReveal delay={0.3}>
-        <Team />
       </ClientReveal>
       
       <ClientReveal delay={0.4}>

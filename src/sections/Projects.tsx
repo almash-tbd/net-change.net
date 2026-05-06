@@ -55,7 +55,8 @@ const ProjectSliderCard = ({
           className="w-full h-full object-cover"
         />
         {/* Cinematic Gradient Overlay */}
-        <div className="absolute inset-0 bg-linear-to-t from-slate-950/90 via-slate-950/40 to-transparent" />
+        <div className="absolute inset-0 bg-linear-to-t from-slate-950/90 via-slate-950/70 to-slate-950/40" />
+        <div className="absolute inset-x-0 bottom-0 h-3/4 bg-linear-to-t from-slate-950 via-slate-950/90 to-transparent" />
       </div>
 
       {/* Glassy Content Overlay */}
@@ -68,13 +69,13 @@ const ProjectSliderCard = ({
           }}
           transition={{ duration: 0.5, delay: isActive ? 0.2 : 0 }}
         >
-          <span className="text-primary font-black text-[10px] tracking-widest uppercase block mb-4">
+          <span className="text-accent font-black text-[10px] tracking-widest uppercase block mb-4 drop-shadow-md">
             {project.category}
           </span>
-          <h3 className="text-2xl md:text-3xl text-white font-black uppercase tracking-tighter mb-4 leading-tight italic">
+          <h3 className="text-2xl md:text-3xl text-white font-black uppercase tracking-tighter mb-4 leading-tight italic drop-shadow-lg">
             {project.title}
           </h3>
-          <p className="text-slate-300 text-sm leading-relaxed mb-8 max-w-[320px] font-medium">
+          <p className="text-slate-300 text-sm leading-relaxed mb-8 max-w-[320px] font-medium drop-shadow-md">
             {project.description}
           </p>
 
@@ -83,14 +84,14 @@ const ProjectSliderCard = ({
             <div className="space-y-3">
               <div className="flex justify-between text-[10px] font-black text-white/50 uppercase tracking-widest">
                 <span>Performance Impact</span>
-                <span className="text-primary">98% Progress</span>
+                <span className="text-accent">98% Progress</span>
               </div>
               <div className="w-full h-[3px] bg-white/10 rounded-full overflow-hidden">
                 <motion.div
                   initial={{ width: 0 }}
                   animate={{ width: isActive ? "98%" : "0%" }}
                   transition={{ duration: 1.5, delay: 0.6 }}
-                  className="h-full bg-primary"
+                  className="h-full bg-accent"
                 />
               </div>
             </div>
@@ -99,7 +100,7 @@ const ProjectSliderCard = ({
           <div className="flex items-center gap-6">
             <Link 
               href={`/projects/${project.slug}`} 
-              className="w-16 h-16 bg-white text-slate-950 rounded-full flex items-center justify-center shadow-premium transition-all duration-300 hover:bg-primary hover:text-white group no-underline"
+              className="w-16 h-16 bg-white text-slate-950 rounded-full flex items-center justify-center shadow-premium transition-all duration-300 hover:bg-accent hover:text-white group no-underline"
             >
               <Plus size={28} className="group-hover:rotate-90 transition-transform duration-300" />
             </Link>
@@ -154,7 +155,7 @@ export const Projects = () => {
     <section id="projects" className="py-8 md:py-10 bg-slate-950 relative overflow-hidden">
       {/* Background Animated Gradient Mesh */}
       <div className="absolute inset-0 pointer-events-none">
-        <div className="absolute top-[-10%] left-[-10%] w-full h-full bg-primary/5 rounded-full blur-[150px] animate-pulse" />
+        <div className="absolute top-[-10%] left-[-10%] w-full h-full bg-accent/5 rounded-full blur-[150px] animate-pulse" />
         <div className="absolute bottom-[-10%] right-[-10%] w-[80%] h-[80%] bg-blue-500/5 rounded-full blur-[150px] animate-pulse" style={{ animationDelay: '2s' }} />
         
         {/* Subtle World Map Dot Texture */}
@@ -166,9 +167,9 @@ export const Projects = () => {
 
       <div className="container-custom relative z-10 mb-6 text-center">
         <div className="max-w-3xl mx-auto space-y-4">
-          <span className="sub-title text-primary/80">Case Studies</span>
+          <span className="sub-title text-accent/80">Case Studies</span>
           <h2 className="text-4xl md:text-5xl font-black text-white leading-tight uppercase tracking-tighter">
-            Incredible <span className="text-primary italic">Global</span> Impact
+            Incredible <span className="text-accent italic">Global</span> Impact
           </h2>
           <p className="text-slate-400 text-lg font-medium max-w-xl mx-auto italic">
             Transforming complex ideas into digital landmarks.
@@ -230,7 +231,7 @@ export const Projects = () => {
                 key={i}
                 onClick={() => setActiveIndex(i)}
                 className={`h-1.5 rounded-full transition-all duration-500 ${
-                  i === activeIndex ? "w-12 bg-primary" : "w-1.5 bg-white/20 hover:bg-white/40"
+                  i === activeIndex ? "w-12 bg-accent" : "w-1.5 bg-white/20 hover:bg-white/40"
                 }`}
               />
             ))}
@@ -250,7 +251,7 @@ export const Projects = () => {
             className="group flex items-center gap-6 text-[10px] font-black uppercase tracking-[0.4em] text-white no-underline"
           >
             <span className="opacity-40 group-hover:opacity-100 transition-opacity">Explore All Work</span>
-            <div className="w-12 h-12 rounded-full bg-primary flex items-center justify-center text-slate-950 group-hover:scale-110 transition-transform">
+            <div className="w-12 h-12 rounded-full bg-accent flex items-center justify-center text-slate-950 group-hover:scale-110 transition-transform">
               <ArrowRight size={20} />
             </div>
           </Link>

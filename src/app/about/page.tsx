@@ -4,7 +4,6 @@ import { About } from "@/sections/About";
 import { CompanyStory } from "@/sections/CompanyStory";
 import { Stats } from "@/sections/Stats";
 import { AboutExpertise } from "@/sections/AboutExpertise";
-import { Team } from "@/sections/Team";
 import { Features } from "@/sections/Features";
 import { CTA } from "@/sections/CTA";
 import { ClientReveal } from "@/components/ClientReveal";
@@ -34,10 +33,6 @@ export default function AboutPage() {
 
       <ClientReveal delay={0.3}>
         <AboutExpertise />
-      </ClientReveal>
-
-      <ClientReveal delay={0.4}>
-        <Team isAboutPage={true} />
       </ClientReveal>
 
       <ClientReveal delay={0.5}>

@@ -84,7 +84,7 @@ const ServiceCardInner = ({
         }}
       >
         {/* ── Solutek-style full-card color reveal on hover ── */}
-        <div className="absolute inset-0 bg-primary opacity-0 group-hover:opacity-100 transition-all duration-500 scale-0 group-hover:scale-110 rounded-full origin-bottom-right pointer-events-none z-0" />
+        <div className="absolute inset-0 bg-primary opacity-0 group-hover:opacity-100 transition-all duration-500 pointer-events-none z-0" />
 
         {/* ── Orange glow border pulse on hover ── */}
         <div className="absolute inset-0 rounded-2xl border-2 border-transparent group-hover:border-primary/20 transition-colors duration-400 pointer-events-none z-0" />

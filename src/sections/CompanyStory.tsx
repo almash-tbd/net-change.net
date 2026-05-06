@@ -30,7 +30,7 @@ export const CompanyStory = () => {
               {companyStory.title.split(' ').slice(0, -1).join(' ')} <span className="text-accent">{companyStory.title.split(' ').pop()}</span>
             </h2>
 
-            <p className="text-secondary text-base leading-relaxed mb-10">
+            <p className="text-slate-900 text-base leading-relaxed mb-10 font-medium">
               {companyStory.content}
             </p>
 
@@ -46,7 +46,7 @@ export const CompanyStory = () => {
                     </div>
                     <div>
                       <h4 className="text-xl font-bold text-primary mb-3 uppercase tracking-tight">{item.label}</h4>
-                      <p className="text-secondary text-sm leading-relaxed">{item.content}</p>
+                      <p className="text-slate-900 text-sm leading-relaxed font-medium">{item.content}</p>
                     </div>
                   </div>
                 </div>
@@ -71,12 +71,12 @@ export const CompanyStory = () => {
               {/* Net-Change dark gradient overlay */}
               <div className="absolute inset-0 bg-linear-to-t from-primary via-primary/20 to-transparent opacity-80" />
 
-              <div className="absolute bottom-10 left-10 right-10">
-                <div className="grid grid-cols-1 sm:grid-cols-3 gap-8">
+              <div className="absolute bottom-6 left-6 right-6 lg:bottom-8 lg:left-8 lg:right-8">
+                <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 lg:gap-3 xl:gap-6">
                   {companyStory.values.map((v, i) => (
-                    <div key={v.title} className="text-white border-l-2 border-accent pl-5">
-                      <h5 className="text-lg font-bold uppercase tracking-tight mb-2">{v.title}</h5>
-                      <p className="text-[11px] font-bold uppercase tracking-widest text-white/70 leading-tight">{v.desc}</p>
+                    <div key={v.title} className="text-white border-l-2 border-accent pl-3 xl:pl-4">
+                      <h5 className="text-sm lg:text-xs xl:text-sm font-bold uppercase tracking-tight mb-2 break-words">{v.title}</h5>
+                      <p className="text-[10px] font-bold uppercase tracking-widest text-white/70 leading-tight">{v.desc}</p>
                     </div>
                   ))}
                 </div>

@@ -74,7 +74,7 @@ export const Navbar = () => {
           {/* Logo */}
           <Link href="/" className="flex items-center no-underline shrink-0 select-none">
             <img 
-              src="/images/logo/logosmall.png" 
+              src="/images/logo/logo.png" 
               alt="Net-Change Logo" 
               className="h-[35px] lg:h-[45px] w-auto object-contain"
             />
@@ -98,8 +98,8 @@ export const Navbar = () => {
                       className={cn(
                         "text-[11.5px] font-extrabold uppercase tracking-[0.12em] transition-colors leading-none",
                         pathname.startsWith(link.href) && link.href !== "#" || openDropdown === link.name
-                          ? "text-primary"
-                          : "text-gray-800 hover:text-primary"
+                          ? "text-accent"
+                          : "text-gray-800 hover:text-accent"
                       )}
                     >
                       {link.name}
@@ -108,7 +108,7 @@ export const Navbar = () => {
                       size={13}
                       className={cn(
                         "text-gray-500 transition-transform duration-300 mt-px",
-                        openDropdown === link.name && "rotate-180 text-primary"
+                        openDropdown === link.name && "rotate-180 text-accent"
                       )}
                     />
                   </Link>
@@ -117,9 +117,9 @@ export const Navbar = () => {
                     href={link.href}
                     className={cn(
                       "text-[11.5px] font-extrabold uppercase tracking-[0.12em] transition-colors no-underline leading-none",
-                      pathname === link.href
-                        ? "text-primary"
-                        : "text-gray-800 hover:text-primary"
+                      (pathname === link.href || (pathname.startsWith(link.href) && link.href !== "/"))
+                        ? "text-accent"
+                        : "text-gray-800 hover:text-accent"
                     )}
                   >
                     {link.name}
@@ -145,14 +145,14 @@ export const Navbar = () => {
                       )}>
                         {link.subLinks.map((sub) => (
                           <Link
-                            key={sub.name}
+                            key={sub.href}
                             href={sub.href}
                             className={cn(
                               "flex items-center justify-between px-4 py-2.5 rounded-xl transition-all duration-300 no-underline group/item",
                               (link as any).isGrid ? "text-[9.5px] py-3 h-full" : "text-[10px]",
                               pathname === sub.href
-                                ? "bg-primary/5 text-primary"
-                                : "text-gray-600 hover:bg-primary/5 hover:text-primary"
+                                ? "bg-accent/5 text-accent"
+                                : "text-gray-600 hover:bg-accent/5 hover:text-accent"
                             )}
                             onClick={() => setOpenDropdown(null)}
                           >
@@ -161,7 +161,7 @@ export const Navbar = () => {
                               size={11} 
                               className={cn(
                                 "transition-all duration-300 shrink-0",
-                                pathname === sub.href ? "text-primary opacity-100" : "text-gray-300 opacity-0 group-hover/item:opacity-100 group-hover/item:text-primary"
+                                pathname === sub.href ? "text-accent opacity-100" : "text-gray-300 opacity-0 group-hover/item:opacity-100 group-hover/item:text-accent"
                               )} 
                             />
                           </Link>
@@ -206,7 +206,7 @@ export const Navbar = () => {
                 <div className="flex justify-between items-center mb-10">
                   <Link href="/" className="flex items-center no-underline" onClick={() => setIsMobileMenuOpen(false)}>
                     <img 
-                      src="/images/logo/logosmall.png" 
+                      src="/images/logo/logo.png" 
                       alt="Net-Change Logo" 
                       className="h-[30px] w-auto object-contain"
                     />
@@ -250,9 +250,12 @@ export const Navbar = () => {
                                 )}
                                 {link.subLinks.map((sub) => (
                                   <Link
-                                    key={sub.name}
+                                    key={sub.href}
                                     href={sub.href}
-                                    className="text-[10px] font-bold uppercase tracking-widest text-gray-600 hover:text-primary no-underline transition-colors"
+                                    className={cn(
+                                      "text-[10px] font-bold uppercase tracking-widest no-underline transition-colors",
+                                      pathname === sub.href ? "text-accent" : "text-gray-600 hover:text-accent"
+                                    )}
                                     onClick={() => setIsMobileMenuOpen(false)}
                                   >
                                     {sub.name}
@@ -267,7 +270,9 @@ export const Navbar = () => {
                           href={link.href}
                           className={cn(
                             "text-[11px] font-bold uppercase tracking-widest no-underline transition-colors",
-                            pathname === link.href ? "text-primary" : "text-gray-900 hover:text-primary"
+                            (pathname === link.href || (pathname.startsWith(link.href) && link.href !== "/")) 
+                              ? "text-accent" 
+                              : "text-gray-900 hover:text-accent"
                           )}
                           onClick={() => setIsMobileMenuOpen(false)}
                         >
@@ -285,7 +290,7 @@ export const Navbar = () => {
                   </div>
                   <div className="flex items-center gap-3 text-[10px] font-bold text-gray-900 uppercase tracking-widest">
                     <Mail size={18} className="text-primary" />
-                    contact@net-change.com
+                    info@net-change.com
                   </div>
                 </div>
               </motion.div>

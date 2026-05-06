@@ -48,8 +48,8 @@ export interface Service {
 export const services: Service[] = [
   {
     id: "1",
-    slug: "software-development",
-    title: "Software Development",
+    slug: "digital-transformation",
+    title: "Digital Transformation Strategy",
     description: "Design and develop scalable, high-performance software solutions tailored to business requirements and operational workflows.",
     image: "/images/services/software-development.png",
     category: "Software",
@@ -82,8 +82,8 @@ export const services: Service[] = [
   },
   {
     id: "2",
-    slug: "data-analytics-insights",
-    title: "Data Analytics & Insights",
+    slug: "enterprise-network",
+    title: "Enterprise Network Infrastructure",
     description: "Transform raw data into actionable insights through advanced analytics, reporting, and visualization techniques.",
     image: "/images/services/data-analytics.jpg",
     category: "Intelligence",
@@ -116,8 +116,8 @@ export const services: Service[] = [
   },
   {
     id: "3",
-    slug: "api-development-integration",
-    title: "API Development & Integration",
+    slug: "cloud-solutions",
+    title: "Cloud Computing Solutions",
     description: "Build secure and efficient APIs to enable seamless communication between systems and third-party services.",
     image: "/images/services/api-development.jpg",
     category: "Integration",
@@ -139,7 +139,7 @@ export const services: Service[] = [
         { title: "Architecting", description: "Designing endpoints and schemas for high-performance data flow." }
       ],
       useCases: [
-        { title: "Payment Systems Integration", description: "Securing millions of transactions with robust, PCI-compliant API bridges.", image: "/images/services/api-development-integration/scenarios/scenario-1.png" },
+        { title: "Payment Systems Integration", description: "Securing millions of transactions with robust API bridges.", image: "/images/services/api-development-integration/scenarios/scenario-1.png" },
         { title: "Third-Party Data Sync", description: "Seamlessly connecting CRM and CMS systems for unified marketing data.", image: "/images/services/api-development-integration/scenarios/scenario-2.png" },
         { title: "Legacy System Gateways", description: "Enabling modern apps to interact safely with legacy database backends.", image: "/images/services/api-development-integration/scenarios/scenario-3.png" }
       ],
@@ -150,8 +150,8 @@ export const services: Service[] = [
   },
   {
     id: "4",
-    slug: "ui-ux-design",
-    title: "UI/UX Design",
+    slug: "cybersecurity-services",
+    title: "Cybersecurity Services",
     description: "Create intuitive and user-focused digital experiences that enhance usability and product engagement.",
     image: "/images/services/ui-ux-design.png",
     category: "Design",
@@ -178,7 +178,6 @@ export const services: Service[] = [
         { title: "Mobile Accessibility Audit", description: "Ensuring universal access across all device types and user abilities.", image: "/images/services/ui-ux-design/scenarios/scenario-3.png" }
       ],
       faqs: [
-        { question: "Is the design accessible?", answer: "Yes, we audit every screen against WCAG 2.1 AA standards as a default." }
       ]
     }
   },
@@ -278,10 +277,8 @@ export interface Project {
     answer: string;
   }[];
   details?: {
-    client: string;
     duration: string;
     location: string;
-    standard: string;
   };
   heroImage?: string; // New: Unique image for detail page hero
 }
@@ -293,7 +290,7 @@ export const blogPosts: BlogPost[] = [
     title: "Next-Gen Web Architectures: Beyond Single Page Applications",
     description: "Exploring the shift from SPAs to hybrid architectures like Server Components and Islands of Interactivity for optimal performance.",
     image: "/images/blog/hero_languages.webp",
-    author: "Dr. Marcus Chen",
+    author: "M. Sharma",
     authorRole: "Chief Technology Architect",
     authorImage: "/images/blog/author_marcus.webp",
     category: "Web Development",
@@ -320,7 +317,7 @@ export const blogPosts: BlogPost[] = [
     title: "Strategic Mobile Ecosystems: Cross-Platform Excellence in 2024",
     description: "How to leverage React Native and Flutter to build high-performance mobile apps without compromising user experience.",
     image: "/images/blog/hero_ai.webp",
-    author: "Dr. Marcus Chen",
+    author: "M. Sharma",
     authorRole: "Chief Technology Architect",
     authorImage: "/images/blog/author_marcus.webp",
     category: "App Development",
@@ -347,7 +344,7 @@ export const blogPosts: BlogPost[] = [
     title: "Cognitive Design: The Neuroscience of User Retention",
     description: "Applying psychological principles and neuro-design to create interfaces that drive engagement and long-term retention.",
     image: "/images/blog/hero_listing.webp",
-    author: "Dr. Marcus Chen",
+    author: "M. Sharma",
     authorRole: "Chief Technology Architect",
     authorImage: "/images/blog/author_marcus.webp",
     category: "UI/UX Design",
@@ -374,7 +371,7 @@ export const blogPosts: BlogPost[] = [
     title: "Hyper-Scale Backend Architectures: Mastering Event-Driven Systems",
     description: "Designing resilient backend systems that scale horizontally using event sourcing and message queues.",
     image: "/images/blog/hero_microservices.webp",
-    author: "Dr. Marcus Chen",
+    author: "M. Sharma",
     authorRole: "Chief Technology Architect",
     authorImage: "/images/blog/author_marcus.webp",
     category: "Backend Development",
@@ -401,7 +398,7 @@ export const blogPosts: BlogPost[] = [
     title: "Sovereign Clouds & Infrastructure as Code: The Future of DevOps",
     description: "Navigating the complexities of cloud-native deployments with terraform and local-first cloud infrastructure.",
     image: "/images/blog/hero_cloud.webp",
-    author: "Dr. Marcus Chen",
+    author: "M. Sharma",
     authorRole: "Chief Technology Architect",
     authorImage: "/images/blog/author_marcus.webp",
     category: "Cloud & DevOps",
@@ -428,7 +425,7 @@ export const blogPosts: BlogPost[] = [
     title: "API Economy: Building Resilient and Scalable Integration Layers",
     description: "Best practices for designing GraphQL and REST APIs that power modern digital ecosystems.",
     image: "/images/blog/hero_migration.webp",
-    author: "Dr. Marcus Chen",
+    author: "M. Sharma",
     authorRole: "Chief Technology Architect",
     authorImage: "/images/blog/author_marcus.webp",
     category: "API Development",
@@ -455,7 +452,7 @@ export const blogPosts: BlogPost[] = [
     title: "Resilience Engineering: Patterns for Highly Available Systems",
     description: "Implementing circuit breakers, retry logic, and bulkheads to ensure system stability under load.",
     image: "/images/blog/hero_blockchain.webp",
-    author: "Dr. Marcus Chen",
+    author: "M. Sharma",
     authorRole: "Chief Technology Architect",
     authorImage: "/images/blog/author_marcus.webp",
     category: "System Design",
@@ -482,7 +479,7 @@ export const blogPosts: BlogPost[] = [
     title: "Latency Matters: A Technical Deep-Dive into Web Performance",
     description: "Optimizing the Critical Rendering Path and reducing TTI for enterprise-scale web applications.",
     image: "/images/blog/hero_arvr.webp",
-    author: "Dr. Marcus Chen",
+    author: "M. Sharma",
     authorRole: "Chief Technology Architect",
     authorImage: "/images/blog/author_marcus.webp",
     category: "Performance Optimization",
@@ -509,7 +506,7 @@ export const blogPosts: BlogPost[] = [
     title: "Zero-Trust Paradigms: Securing the Modern Enterprise",
     description: "Moving beyond perimeter security to a comprehensive zero-trust architecture for data protection.",
     image: "/images/blog/hero_security.webp",
-    author: "Dr. Marcus Chen",
+    author: "M. Sharma",
     authorRole: "Chief Technology Architect",
     authorImage: "/images/blog/author_marcus.webp",
     category: "Security",
@@ -536,7 +533,7 @@ export const blogPosts: BlogPost[] = [
     title: "Sustainable Tech: The Power of Green Coding in Modern Enterprise",
     description: "Reducing the carbon footprint of digital products through efficient algorithms, serverless architecture, and responsible design.",
     image: "/images/blog/hero_sustainable.webp",
-    author: "Dr. Marcus Chen",
+    author: "M. Sharma",
     authorRole: "Chief Technology Architect",
     authorImage: "/images/blog/author_marcus.webp",
     category: "Sustainability",
@@ -563,7 +560,7 @@ export const blogPosts: BlogPost[] = [
     title: "No-Code Governance: Empowering Citizen Developers Safely",
     description: "Bridging the gap between business velocity and IT security through robust governance frameworks for no-code platforms.",
     image: "/images/blog/hero_nocode.webp",
-    author: "Dr. Marcus Chen",
+    author: "M. Sharma",
     authorRole: "Chief Technology Architect",
     authorImage: "/images/blog/author_marcus.webp",
     category: "Enterprise Governance",
@@ -579,7 +576,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         sectionTitle: "The Solution: The Governed Sandbox",
-        paragraph: "We implement a 'Governed Sandbox' model where IT provides pre-approved components, data connectors, and security protocols. Business users have the freedom to build within these guardrails, ensuring that velocity is achieved without sacrificing compliance. This unified approach turns Shadow IT into a strategic asset for the modern enterprise."
+        paragraph: "We implement a 'Governed Sandbox' model where IT provides pre-approved components, data connectors, and security protocols. Business users have the freedom to build within these guardrails, ensuring that velocity is achieved. This unified approach turns Shadow IT into a strategic asset for the modern enterprise."
       }
     ],
     relatedSlugs: ["strategic-mobile-ecosystems", "api-economy-integration-layers"]
@@ -631,7 +628,7 @@ export const projects: Project[] = [
       { question: "Is there a limit on the number of concurrent users?", answer: "Our cloud architecture scales automatically to support thousands of users without lag." },
       { question: "How are system updates and security patches handled?", answer: "Automated updates are deployed during low-traffic windows to ensure 100% availability." }
     ],
-    details: { client: "Global Industries Ltd", duration: "12 Months", location: "Mumbai, India", standard: "ISO 9001" },
+    details: { duration: "12 Months", location: "Mumbai, India" },
     heroImage: "/images/projects/erp-system.png"
   },
   {
@@ -678,7 +675,7 @@ export const projects: Project[] = [
       { question: "Does the CRM support automated marketing workflows?", answer: "The system includes a robust engine for lead nurturing and targeted email campaign triggers." },
       { question: "How does the lead scoring algorithm work?", answer: "It uses weighted logic based on interaction frequency and conversion patterns to prioritize leads." }
     ],
-    details: { client: "Vista Sales Synergy", duration: "8 Months", location: "London, UK", standard: "GDPR Compliant" },
+    details: { duration: "8 Months", location: "Mumbai, India" },
     heroImage: "/images/projects/crm-platform.png"
   },
   {
@@ -725,7 +722,7 @@ export const projects: Project[] = [
       { question: "Can reports be exported to other formats?", answer: "The system supports one-click exports to high-resolution PDF, Excel, and raw CSV files." },
       { question: "Is the dashboard accessible to non-technical users?", answer: "We prioritized intuitive UX, allowing managers to derive insights without needing SQL knowledge." }
     ],
-    details: { client: "RetailPulse Solutions", duration: "6 Months", location: "Global / Remote", standard: "SOC2 Type II" },
+    details: { duration: "6 Months", location: "Remote, India" },
     heroImage: "/images/projects/sales-analytics.png"
   },
   {
@@ -771,7 +768,7 @@ export const projects: Project[] = [
       { question: "Can we integrate data from non-digital sources?", answer: "We can build ingestion pipelines for formatted Excel logs and manual entry forms." },
       { question: "Is the BI suite compatible with mobile devices?", answer: "Yes, all reports are optimized for high-fidelity viewing on both iOS and Android tablets." }
     ],
-    details: { client: "Nexus Enterprise", duration: "10 Months", location: "Singapore", standard: "ISO 27001" },
+    details: { duration: "10 Months", location: "Bangalore, India" },
     heroImage: "/images/projects/bi-reporting.png"
   },
   {
@@ -811,13 +808,12 @@ export const projects: Project[] = [
     gallery: ["/images/projects/payment-api.png"],
     features: ["Multi-currency Support", "Automated Fraud Shield", "Seamless One-click Checkout", "Real-time Transaction Logs"],
     faqs: [
-      { question: "Is it PCI-DSS compliant?", answer: "Yes, our integration follows strict PCI Level 1 security standards to handle sensitive card information with tokenized data flows." },
       { question: "How are refunds handled?", answer: "Refunds are processed automatically through a secure admin portal with full audit trails and instant synchronization with your accounting core." },
       { question: "Does the API support 3D Secure 2.0?", answer: "Absolutely. We implement the latest SCA requirements to ensure maximum transaction safety and reduced liability for merchants." },
       { question: "Can we add new local payment methods later?", answer: "The gateway is designed with a modular architecture, making it simple to add regional payment methods like iDEAL, Alipay, or UPI." },
       { question: "How do you handle transaction-level fraud?", answer: "We integrated a real-time risk scoring engine that analyzes hundreds of signals per transaction to block suspicious activity instantly." }
     ],
-    details: { client: "Aura E-Commerce", duration: "4 Months", location: "Dubai, UAE", standard: "PCI-DSS Level 1" },
+    details: { duration: "4 Months", location: "New Delhi, India" },
     heroImage: "/images/projects/payment-api.png"
   },
   {
@@ -864,7 +860,7 @@ export const projects: Project[] = [
       { question: "What are the benefits of gRPC for this project?", answer: "gRPC provides low-latency, binary communication between services, making it significantly faster than traditional REST for internal data bridges." },
       { question: "How is data consistency managed?", answer: "We implement eventual consistency using Kafka for event sourcing, ensuring all distributed services are synchronized within milliseconds." }
     ],
-    details: { client: "CloudScale Networks", duration: "14 Months", location: "San Francisco, CA", standard: "SOC2" },
+    details: { duration: "14 Months", location: "Hyderabad, India" },
     heroImage: "/images/projects/microservices.png"
   },
   {
@@ -894,7 +890,7 @@ export const projects: Project[] = [
       { step: "Research", desc: "Analyzing user behavior heatmaps and conducting stakeholder interviews." },
       { step: "Wireframing", desc: "Mapping out the core user journeys and information architecture." },
       { step: "Prototyping", desc: "Developing interactive high-fidelity models for user validation." },
-      { step: "Audit", desc: "Rigorous accessibility testing against WCAG 2.1 AA standards." }
+      { step: "Audit", desc: "Rigorous accessibility testing." }
     ],
     impact: [
       "55% increase in daily active users",
@@ -905,12 +901,11 @@ export const projects: Project[] = [
     features: ["Intuitive Navigation Mapping", "Modern Minimalist Aesthetic", "High-fidelity Prototyping", "Consistent Design System"],
     faqs: [
       { question: "Did you perform user testing?", answer: "Yes, we conducted three rounds of qualitative user testing to validate all core design changes against real-world navigation patterns." },
-      { question: "Is the new design accessible?", answer: "Absolutely. The redesign meets WCAG 2.1 AA standards for high-contrast accessibility and screen-reader compatibility across all devices." },
       { question: "How do you measure UX success?", answer: "We track metrics like task completion rate, time-on-task, and heatmaps to quantitatively prove the design's effectiveness and ROI." },
       { question: "Can the design system scale?", answer: "Yes, we build modular, atomic components in Figma that can be reused across multiple platforms while maintaining absolute brand consistency." },
       { question: "Do you provide developer handoffs?", answer: "We provide detailed documentation on spacing, typography, and interactive behaviors for a seamless bridge from design to frontend code." }
     ],
-    details: { client: "NeoBank Solutions", duration: "5 Months", location: "Berlin, Germany", standard: "WCAG 2.1 AA" },
+    details: { duration: "5 Months", location: "Pune, India" },
     heroImage: "/images/projects/uiux-redesign.png"
   },
   {
@@ -957,7 +952,7 @@ export const projects: Project[] = [
       { question: "What is the uptime guarantee?", answer: "We offer a 99.9% SLA, backed by redundant cloud infrastructure and 24/7 automated incident monitoring and response." },
       { question: "Does it support world-wide payments?", answer: "Yes, through our Stripe integration, users can pay in 135+ currencies using cards, digital wallets, and local bank transfers." }
     ],
-    details: { client: "Startup Flow Hub", duration: "9 Months", location: "New York, NY", standard: "HIPAA Compliant" },
+    details: { duration: "9 Months", location: "Chennai, India" },
     heroImage: "/images/projects/saas-platform.png"
   },
   {
@@ -1003,7 +998,7 @@ export const projects: Project[] = [
       { question: "How do you handle disaster recovery?", answer: "We script automated backups and multi-region replication to ensure your systems can be restored within minutes in the event of an outage." },
       { question: "Is the deployment process safe?", answer: "All deployments undergo automated unit and integration tests; any failure triggers an immediate, safe rollback to the last stable version." }
     ],
-    details: { client: "ScaleOps Tech", duration: "7 Months", location: "Remote / Global", standard: "NIST Cybersecurity Framework" },
+    details: { duration: "7 Months", location: "Remote, India" },
     heroImage: "/images/projects/cloud-deployment.png"
   }
 ];
@@ -1101,22 +1096,22 @@ export const teamMembers: TeamMember[] = [
 ];
 
 export const companyStory = {
-  title: "Simple Network Monitoring",
-  content: "Net-Change was built with a simple goal: to make network monitoring easy for everyone. We believe that tracking your network status and devices should be simple, clear, and fast.",
-  mission: "To provide the easiest and most powerful network monitoring tools for users everywhere.",
-  vision: "To be the world's most user-friendly system for monitoring networks and devices.",
+  title: "Net Change",
+  content: "Net Change has been at the forefront of the Technology industry since 1998. We specialize in Digital Transformation Strategy, Enterprise Network Infrastructure, Cloud Computing Solutions, and Cybersecurity Services for B2B Enterprise clients globally.",
+  mission: "To provide the easiest and most powerful digital transformation tools for B2B enterprises everywhere.",
+  vision: "To be the world's most trusted partner for scaling enterprise digital infrastructure.",
   values: [
-    { title: "Simplicity", desc: "We focus on making things easy to use and understand." },
-    { title: "Speed", desc: "Our system is built for fast performance and real-time alerts." },
-    { title: "Trust", desc: "Safety and security are at the heart of everything we build." }
+    { title: "Transformation", desc: "We focus on modernizing legacy workflows to drive digital growth." },
+    { title: "Scale", desc: "Our systems are built for fast performance and infinite scalability." },
+    { title: "Security", desc: "Zero-trust architecture and threat mitigation are at our core." }
   ]
 };
 
 export const achievements = [
-  { value: "3.5k+", label: "Happy Users" },
-  { value: "15+", label: "Years of Experience" },
-  { value: "500+", label: "Active Networks" },
-  { value: "99%", label: "User Satisfaction" }
+  { value: "1998", label: "Established" },
+  { value: "26+", label: "Years of Excellence" },
+  { value: "500+", label: "Enterprise Clients" },
+  { value: "99.9%", label: "System Uptime" }
 ];
 
 export const faqs = [

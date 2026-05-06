@@ -12,7 +12,7 @@ const features = [
   },
   {
     title: "Global Recognition",
-    description: "Multi-award winning IT service provider recognized for excellence in security globally.",
+    description: "Multi-award winning IT service provider recognized for excellence globally.",
     icon: Award,
   },
   {
@@ -59,7 +59,7 @@ export const Features = ({ isAboutPage = false }: { isAboutPage?: boolean }) => 
               Empowering Enterprises With <span className="text-accent">Premium IT</span> Solutions
             </h2>
             
-            <p className="text-secondary text-base md:text-lg leading-relaxed">
+            <p className="text-slate-900 text-base md:text-lg leading-relaxed">
               Choosing the right IT partner is critical to your long-term success. Net-Change delivers enterprise-grade infrastructure with rapid response times and zero-trust security.
             </p>
           </div>
@@ -118,7 +118,7 @@ export const Features = ({ isAboutPage = false }: { isAboutPage?: boolean }) => 
                     {feature.title}
                   </h4>
                   
-                  <p className="text-sm text-secondary leading-relaxed grow">
+                  <p className="text-sm text-slate-900 leading-relaxed grow">
                     {feature.description}
                   </p>
                   
@@ -148,7 +148,7 @@ export const Features = ({ isAboutPage = false }: { isAboutPage?: boolean }) => 
               The Trusted <span className="text-accent">IT Partner</span> For Global Enterprise
             </h2>
 
-            <p className="text-secondary text-base md:text-lg mb-12 leading-relaxed">
+            <p className="text-slate-900 text-base md:text-lg mb-12 leading-relaxed">
               Choosing the right IT partner is critical to your long-term success. Net-Change
               offers a unique combination of technical depth and industry experience.
             </p>
@@ -170,7 +170,7 @@ export const Features = ({ isAboutPage = false }: { isAboutPage?: boolean }) => 
                   </div>
                   <div className={isAboutPage ? 'group-hover:translate-y-[-2px] transition-all duration-500' : ''}>
                     <h4 className="text-lg font-bold uppercase tracking-tight mb-3 text-primary group-hover:text-accent transition-colors">{feature.title}</h4>
-                    <p className="text-sm text-secondary leading-relaxed">{feature.description}</p>
+                    <p className="text-sm text-slate-900 leading-relaxed">{feature.description}</p>
                   </div>
                 </motion.div>
               ))}

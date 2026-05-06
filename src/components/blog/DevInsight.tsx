@@ -26,7 +26,7 @@ export const DevInsight = ({ title, content }: DevInsightProps) => {
           </span>
         </div>
 
-        <p className="text-secondary text-base leading-relaxed">
+        <p className="text-slate-900 text-base leading-relaxed">
           {content}
         </p>
       </div>

@@ -11,7 +11,7 @@ export const ProcessSection = () => {
   const [hoveredId, setHoveredId] = useState<number | null>(null);
 
   return (
-    <section id="process" className="section-padding bg-white relative overflow-hidden">
+    <section id="process" className="py-20 bg-white relative overflow-hidden">
       <div className="container-custom">
         <div className="text-center max-w-3xl mx-auto mb-16 px-4">
           <span className="sub-title">Our Working Process</span>
@@ -20,7 +20,7 @@ export const ProcessSection = () => {
           </h2>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-10 relative items-start">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-10 relative items-stretch">
           {/* Connecting Line (Desktop) */}
           <div className="hidden lg:block absolute top-[52px] left-0 w-full h-[2px] bg-gray-100 z-0" />
 
@@ -31,7 +31,7 @@ export const ProcessSection = () => {
             return (
               <div
                 key={idx}
-                className="relative"
+                className="relative h-full"
                 onMouseEnter={() => setHoveredId(idx)}
                 onMouseLeave={() => setHoveredId(null)}
               >
@@ -41,7 +41,7 @@ export const ProcessSection = () => {
                   viewport={{ once: true }}
                   transition={{ duration: 0.5, delay: idx * 0.1 }}
                   className={`
-                    w-full p-10 rounded-2xl bg-white border border-transparent transition-all duration-300 flex flex-col items-center text-center
+                    w-full h-full p-10 rounded-2xl bg-white border border-transparent transition-all duration-300 flex flex-col items-center text-center
                     ${isHovered ? "border-accent shadow-premium-lg z-10" : "shadow-premium"}
                   `}
                 >
@@ -62,7 +62,7 @@ export const ProcessSection = () => {
                     {step.title}
                   </h3>
                   
-                  <p className="text-secondary text-sm leading-relaxed mb-0">
+                  <p className="text-slate-900 text-sm leading-relaxed mb-0">
                     {step.desc}
                   </p>
 

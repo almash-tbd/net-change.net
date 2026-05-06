@@ -11,7 +11,7 @@ export const Blog = () => {
   const featuredPosts = blogPosts.slice(0, 3);
 
   return (
-    <section id="blog" className="py-24 md:py-32 bg-white relative overflow-hidden">
+    <section id="blog" className="py-20 bg-white relative overflow-hidden">
       {/* Background accents */}
       <div className="absolute top-0 right-0 w-1/3 h-1/3 bg-linear-to-bl from-primary/5 to-transparent -z-10 blur-3xl" />
       <div className="absolute bottom-0 left-0 w-1/2 h-1/2 bg-linear-to-tr from-slate-50 to-transparent -z-10 blur-3xl" />
@@ -58,27 +58,12 @@ export const Blog = () => {
           </motion.div>
         </div>
 
-        <div className="flex flex-col lg:flex-row justify-center items-stretch gap-10 lg:gap-0 mt-8 group/blog-cards perspective-2000">
-          {featuredPosts.map((post, i) => {
-            const rotation = i === 0 ? -4 : i === 1 ? 0 : 4;
-            return (
-              <div 
-                key={post.id}
-                style={{ 
-                  "--r": rotation,
-                  zIndex: 10 - i 
-                } as React.CSSProperties}
-                className={`relative w-full md:max-w-[400px] lg:max-w-[360px] xl:max-w-[400px] transition-all duration-700 ease-[cubic-bezier(0.23,1,0.32,1)]
-                  lg:-mx-16 xl:-mx-20
-                  hover:!z-50 hover:!scale-105
-                  lg:group-hover/blog-cards:mx-6
-                  transform lg:rotate-[calc(var(--r)*1deg)] lg:group-hover/blog-cards:rotate-0
-                `}
-              >
-                <BlogCard post={post} index={i} isHomePreview />
-              </div>
-            );
-          })}
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          {featuredPosts.map((post, i) => (
+            <div key={post.id} className="relative w-full">
+              <BlogCard post={post} index={i} isHomePreview />
+            </div>
+          ))}
         </div>
       </div>
     </section>

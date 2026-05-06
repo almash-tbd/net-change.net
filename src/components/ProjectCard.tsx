@@ -31,11 +31,12 @@ export const ProjectCard = ({ project, index }: ProjectCardProps) => {
           className="object-cover transition-transform duration-1000 ease-out group-hover:scale-115"
         />
         {/* Dark Overlay Gradient */}
-        <div className="absolute inset-0 bg-linear-to-t from-slate-950/90 via-slate-950/20 to-transparent" />
+        <div className="absolute inset-0 bg-linear-to-t from-slate-950/90 via-slate-950/50 to-slate-950/20" />
+        <div className="absolute inset-x-0 bottom-0 h-3/4 bg-linear-to-t from-slate-950 via-slate-950/80 to-transparent" />
       </div>
 
       {/* Brand Accent Border Overlay (Reveals on Hover) */}
-      <div className="absolute inset-0 border-[3px] border-orange-500/0 group-hover:border-orange-500 transition-all duration-500 rounded-3xl pointer-events-none z-10" />
+      <div className="absolute inset-0 border-[3px] border-accent/0 group-hover:border-accent transition-all duration-500 rounded-3xl pointer-events-none z-10" />
 
       {/* Content Container */}
       <div className="absolute bottom-0 left-0 w-full p-10 z-20">
@@ -44,20 +45,20 @@ export const ProjectCard = ({ project, index }: ProjectCardProps) => {
           <motion.p 
             initial={{ opacity: 0, x: -20 }}
             whileInView={{ opacity: 1, x: 0 }}
-            className="text-orange-500 font-black text-xs uppercase tracking-[3px] mb-3"
+            className="text-accent font-black text-xs uppercase tracking-[3px] mb-3 drop-shadow-md"
           >
             {project.category}
           </motion.p>
           
           {/* Title */}
-          <h3 className="text-3xl font-bold text-white mb-4 leading-tight group-hover:text-orange-100 transition-colors duration-300">
+          <h3 className="text-3xl font-bold text-white mb-4 leading-tight group-hover:text-accent transition-colors duration-300 drop-shadow-lg">
             {project.title}
           </h3>
 
           {/* Revealable Description & Button Area */}
           <div className="grid grid-rows-[0fr] group-hover:grid-rows-[1fr] transition-all duration-500 ease-in-out">
             <div className="overflow-hidden">
-              <p className="text-white/70 text-sm leading-relaxed mb-8 max-w-[90%] font-medium">
+              <p className="text-white/80 text-sm leading-relaxed mb-8 max-w-[90%] font-medium drop-shadow-md">
                 {project.description}
               </p>
               
@@ -65,7 +66,7 @@ export const ProjectCard = ({ project, index }: ProjectCardProps) => {
                 href={`/projects/${project.slug}`}
                 className="inline-flex items-center gap-4 group/btn"
               >
-                <div className="w-14 h-14 bg-orange-500 rounded-full flex items-center justify-center text-white transition-all duration-300 group-hover/btn:bg-white group-hover/btn:text-orange-600 shadow-lg shadow-orange-500/30">
+                <div className="w-14 h-14 bg-accent rounded-full flex items-center justify-center text-white transition-all duration-300 group-hover/btn:bg-white group-hover/btn:text-accent shadow-lg shadow-accent/30">
                   <Plus size={24} className="group-hover/btn:rotate-90 transition-transform duration-500" />
                 </div>
                 <span className="text-white font-bold text-sm tracking-widest uppercase opacity-0 -translate-x-4 group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-500 delay-100">

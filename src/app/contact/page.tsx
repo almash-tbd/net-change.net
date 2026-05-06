@@ -5,9 +5,7 @@ import { ClientReveal } from "@/components/ClientReveal";
 
 export default function ContactPage() {
   const contactInfo = [
-    { icon: MapPin, title: "Our Location", content: "123 IT Tower, Silicon Valley, CA 94043" },
-    { icon: Phone, title: "Phone Number", content: "+1 (555) 000-1234" },
-    { icon: Mail, title: "Email Address", content: "contact@net-change.com" }
+    { icon: Mail, title: "Email Address", content: "info@net-change.com" }
   ];
 
   return (
@@ -22,7 +20,7 @@ export default function ContactPage() {
 
       <section className="section-padding bg-white">
         <div className="container-custom">
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div className="max-w-md mx-auto">
             {contactInfo.map((item, idx) => (
               <div
                 key={idx}
@@ -32,7 +30,7 @@ export default function ContactPage() {
                   <item.icon size={32} />
                 </div>
                 <h3 className="text-xl font-bold text-primary mb-4 uppercase tracking-tight italic">{item.title}</h3>
-                <p className="text-secondary text-sm leading-relaxed font-medium">{item.content}</p>
+                <p className="text-slate-900 text-sm leading-relaxed font-medium">{item.content}</p>
               </div>
             ))}
           </div>

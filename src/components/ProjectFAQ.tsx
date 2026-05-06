@@ -41,7 +41,7 @@ export const ProjectFAQ: React.FC<ProjectFAQProps> = ({ faqs }) => {
               </div>
               <div>
                 <h4 className="text-primary font-bold uppercase tracking-tight mb-2 leading-none">Engagement Support</h4>
-                <p className="text-secondary text-sm font-medium">Detailed documentation and technical handovers are provided for every project phase.</p>
+                <p className="text-slate-900 text-sm font-medium">Detailed documentation and technical handovers are provided for every project phase.</p>
               </div>
             </div>
           </div>
@@ -94,7 +94,7 @@ export const ProjectFAQ: React.FC<ProjectFAQProps> = ({ faqs }) => {
                       >
                         <div className="px-8 pb-8 pt-2">
                           <div className="h-px w-full bg-gray-100 mb-6" />
-                          <p className="text-secondary text-base leading-relaxed font-medium">
+                          <p className="text-slate-900 text-base leading-relaxed font-medium">
                             {faq.answer}
                           </p>
                         </div>

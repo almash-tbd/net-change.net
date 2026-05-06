@@ -45,7 +45,7 @@ export const BlogCard = ({ post, index, isHomePreview, variant = "standard" }: B
     y.set(0);
   };
 
-  const accentColor = post.theme?.accentColor || "#DE3B40";
+  const accentColor = post.theme?.accentColor || "#C4951A";
   const gradientFrom = post.theme?.gradientFrom || "rgba(0, 0, 0, 0.7)";
   const gradientTo = post.theme?.gradientTo || "rgba(0, 0, 0, 0)";
 

@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   title: "Net-Change | Leading Digital Transformation",
   description: "Innovative IT solutions, from cloud infrastructure to bespoke AI engineering.",
   icons: {
-    icon: "/images/logo/favicon.png",
+    icon: "/images/logo/favicon.ico",
   },
 };
 

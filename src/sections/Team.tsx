@@ -66,50 +66,26 @@ const TeamMemberInner = ({ member, i, isAboutPage = false }: { member: any; i: n
         transformStyle: "preserve-3d",
       }}
       className={isAboutPage 
-        ? "relative group bg-white rounded-2xl p-4 shadow-solutek hover:shadow-solutek-hover border border-gray-100 transition-shadow duration-500" 
-        : "group perspective-1000 cursor-pointer"}
+        ? "h-full relative group bg-white rounded-2xl p-4 shadow-solutek hover:shadow-solutek-hover border border-gray-100 transition-shadow duration-500" 
+        : "h-full group perspective-1000 cursor-pointer"}
     >
       <div className={isAboutPage
-        ? "overflow-visible text-center flex flex-col items-center"
-        : "bg-white rounded-2xl shadow-premium hover:shadow-premium-lg transition-all duration-500 overflow-visible text-center flex flex-col items-center border-2 border-slate-100 group-hover:border-primary/30"}>
+        ? "h-full overflow-visible text-center flex flex-col items-center"
+        : "h-full bg-white rounded-2xl shadow-premium hover:shadow-premium-lg transition-all duration-500 overflow-visible text-center flex flex-col items-center border-2 border-slate-100 group-hover:border-primary/30"}>
         {/* Image Container with social overlay */}
-        <div className="w-full aspect-square relative overflow-hidden rounded-t-2xl">
+        <div className="w-full aspect-square relative overflow-hidden rounded-t-2xl shrink-0">
           <img
             src={member.image}
             alt={member.name}
             className="w-full h-full object-cover transition-all duration-700 group-hover:scale-110"
           />
 
-          {/* Social Buttons Overlay on Hover */}
-          <div className="absolute inset-0 bg-heading/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center gap-3">
-            {member.socials.linkedin && (
-              <motion.a
-                whileHover={{ scale: 1.2, backgroundColor: "var(--color-primary)" }}
-                href={member.socials.linkedin} target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full bg-white text-heading flex items-center justify-center transition-all duration-300 transform translate-y-4 group-hover:translate-y-0">
-                <ExternalLink size={18} />
-              </motion.a>
-            )}
-            {member.socials.twitter && (
-              <motion.a
-                whileHover={{ scale: 1.2, backgroundColor: "var(--color-primary)" }}
-                href={member.socials.twitter} target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full bg-white text-heading flex items-center justify-center transition-all duration-300 transform translate-y-4 group-hover:translate-y-0 delay-75">
-                <Share2 size={18} />
-              </motion.a>
-            )}
-            {member.socials.github && (
-              <motion.a
-                whileHover={{ scale: 1.2, backgroundColor: "var(--color-primary)" }}
-                href={member.socials.github} target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full bg-white text-heading flex items-center justify-center transition-all duration-300 transform translate-y-4 group-hover:translate-y-0 delay-150">
-                <Code size={18} />
-              </motion.a>
-            )}
-          </div>
         </div>
 
         {/* Information */}
         <motion.div
           style={{ translateZ: contentTranslateZ }}
-          className="p-8 w-full"
+          className="p-8 w-full flex flex-col grow"
         >
           <h3 className="text-lg text-heading font-black uppercase tracking-tight mb-2 group-hover:text-primary transition-colors">{member.name}</h3>
           <p className="text-[10px] font-black uppercase tracking-[0.2em] text-primary mb-4">{member.role}</p>

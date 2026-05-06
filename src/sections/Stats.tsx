@@ -4,10 +4,10 @@ import React from "react";
 import { motion } from "framer-motion";
 
 const stats = [
-  { value: "3.5k+", label: "Success Projects", desc: "Digital transformations." },
-  { value: "1.2k+", label: "Global Clients", desc: "Trusted by enterprise." },
-  { value: "15+", label: "Years Experience", desc: "Industry-leading IT." },
-  { value: "150+", label: "Expert Engineers", desc: "Technical excellence." },
+  { value: "300+", label: "Success Projects", desc: "Digital transformations." },
+  { value: "100+", label: "Global Clients", desc: "Trusted by enterprise." },
+  { value: "10+", label: "Years Experience", desc: "Industry-leading IT." },
+  { value: "50+", label: "Expert Engineers", desc: "Technical excellence." },
 ];
 
 export const Stats = ({ isAboutPage = false }: { isAboutPage?: boolean }) => {
