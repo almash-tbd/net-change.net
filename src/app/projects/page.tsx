@@ -31,11 +31,6 @@ export default function ProjectsPage() {
                 Incredible <br /> <span className="text-accent">Success Stories</span>
               </h2>
             </div>
-            <div className="hidden md:block">
-              <button className="btn btn-primary">
-                View All Projects
-              </button>
-            </div>
           </div>
 
           <ProjectGrid initialProjects={projects} />
