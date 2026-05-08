@@ -20,15 +20,15 @@ export const CTA = () => {
           <div className="absolute bottom-0 right-1/4 w-[300px] h-[300px] bg-accent/5 rounded-full blur-[80px] translate-y-1/2 pointer-events-none" />
           
           <div className="max-w-4xl mx-auto relative z-10">
-            <span className="inline-flex items-center gap-3 text-primary text-[11px] font-bold uppercase tracking-[0.3em] mb-8">
-               <span className="w-6 h-[1.5px] bg-primary/50" />
+            <span className="inline-flex items-center gap-3 text-accent text-[11px] font-bold uppercase tracking-[0.3em] mb-8">
+               <span className="w-6 h-[1.5px] bg-accent/50" />
                Join the Future
-               <span className="w-6 h-[1.5px] bg-primary/50" />
+               <span className="w-6 h-[1.5px] bg-accent/50" />
             </span>
             
             <h2 className="text-3xl md:text-5xl lg:text-5.5xl font-black text-white leading-[1.1] mb-8 uppercase tracking-tight">
               Ready To Scale Your <br className="hidden md:block" />
-              Business <span className="text-primary italic">Success</span>?
+              Business <span className="text-accent italic">Success</span>?
             </h2>
             
             <p className="text-white/60 text-base md:text-lg leading-relaxed max-w-2xl mx-auto mb-12 font-medium">

@@ -30,7 +30,7 @@ export default function ContactPage() {
                   <item.icon size={32} />
                 </div>
                 <h3 className="text-xl font-bold text-primary mb-4 uppercase tracking-tight italic">{item.title}</h3>
-                <p className="text-slate-900 text-sm leading-relaxed font-medium">{item.content}</p>
+                <p className="text-heading text-sm leading-relaxed font-medium">{item.content}</p>
               </div>
             ))}
           </div>

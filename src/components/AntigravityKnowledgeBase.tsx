@@ -32,7 +32,7 @@ export const AntigravityKnowledgeBase = ({ faqs, className = "" }: AntigravityKn
             <h2 className="text-3xl md:text-5xl font-bold text-primary uppercase tracking-tight mb-8">
               Common <span className="text-accent">Inquiries</span> & Solutions
             </h2>
-            <p className="text-slate-900 text-lg leading-relaxed mb-10">
+            <p className="text-heading text-lg leading-relaxed mb-10">
               We provide comprehensive answers to our clients' most frequent questions regarding infrastructure, security, and digital transformation.
             </p>
             <div className="p-8 rounded-2xl bg-light border border-gray-100 flex items-center gap-6">
@@ -41,7 +41,7 @@ export const AntigravityKnowledgeBase = ({ faqs, className = "" }: AntigravityKn
               </div>
               <div>
                 <h4 className="text-primary font-bold uppercase tracking-tight mb-1">Expert Support</h4>
-                <p className="text-slate-900 text-sm">Our team is available 24/7 for technical assistance.</p>
+                <p className="text-heading text-sm">Our team is available 24/7 for technical assistance.</p>
               </div>
             </div>
           </div>
@@ -94,7 +94,7 @@ export const AntigravityKnowledgeBase = ({ faqs, className = "" }: AntigravityKn
                       >
                         <div className="px-8 pb-8 pt-2">
                           <div className="h-px w-full bg-gray-100 mb-6" />
-                          <p className="text-slate-900 text-base leading-relaxed">
+                          <p className="text-heading text-base leading-relaxed">
                             {faq.answer}
                           </p>
                         </div>

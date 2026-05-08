@@ -62,7 +62,7 @@ export const ProcessSection = () => {
                     {step.title}
                   </h3>
                   
-                  <p className="text-slate-900 text-sm leading-relaxed mb-0">
+                  <p className="text-heading text-sm leading-relaxed mb-0">
                     {step.desc}
                   </p>
 

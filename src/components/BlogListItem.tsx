@@ -75,7 +75,7 @@ export const BlogListItem = ({ post, index, isFeatured = false, isWide = false }
             {post.title}
           </h3>
 
-          <p className="text-slate-900 text-sm md:text-base leading-relaxed line-clamp-3 mb-8">
+          <p className="text-heading text-sm md:text-base leading-relaxed line-clamp-3 mb-8">
             {post.description}
           </p>
 

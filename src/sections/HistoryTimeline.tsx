@@ -19,7 +19,7 @@ export const HistoryTimeline = () => {
           <h2 className="text-3xl md:text-5xl font-black text-heading uppercase tracking-tighter leading-tight mb-8">
             Architecting <span className="text-primary italic">Milestones</span> <br /> Since 2012
           </h2>
-          <p className="text-slate-900 text-sm md:text-base leading-relaxed">
+          <p className="text-heading text-sm md:text-base leading-relaxed">
             Our journey from a boutique consultancy to a global leader in high-performance infrastructure and enterprise-grade intelligence.
           </p>
         </div>
@@ -58,7 +58,7 @@ export const HistoryTimeline = () => {
                      <h3 className="text-2xl font-black text-heading uppercase tracking-tighter mb-4 group-hover:text-primary transition-colors">
                         {milestone.title}
                      </h3>
-                     <p className="text-slate-900 text-sm leading-relaxed font-medium">
+                     <p className="text-heading text-sm leading-relaxed font-medium">
                         {milestone.desc}
                      </p>
                   </div>

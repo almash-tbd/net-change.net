@@ -50,7 +50,7 @@ export const TOC = ({ sections }: TOCProps) => {
               key={s.id}
               href={`#${s.id}`}
               className={`group flex items-center gap-2 text-[12px] font-bold uppercase tracking-widest transition-all no-underline ${
-                isActive ? "text-accent" : "text-slate-900 hover:text-primary"
+                isActive ? "text-accent" : "text-heading hover:text-primary"
               }`}
             >
               <ChevronRight

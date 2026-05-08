@@ -29,7 +29,7 @@ export const ServiceFAQ = ({ faqs }: ServiceFAQProps) => {
               className="w-full py-5 flex items-center justify-between text-left group transition-all duration-300"
             >
               <span className={`text-xl md:text-2xl font-bold transition-all duration-500 tracking-tight ${
-                isOpen ? "text-blue-600" : "text-gray-900 group-hover:text-blue-500"
+                isOpen ? "text-accent" : "text-gray-900 group-hover:text-accent"
               }`}>
                 {faq.question}
               </span>
@@ -43,11 +43,11 @@ export const ServiceFAQ = ({ faqs }: ServiceFAQProps) => {
                 >
                   {/* Horizontal Line */}
                   <div className={`absolute top-1/2 left-0 w-full h-[2px] -translate-y-1/2 rounded-full transition-colors duration-300 ${
-                    isOpen ? "bg-blue-600" : "bg-gray-400 group-hover:bg-blue-400"
+                    isOpen ? "bg-accent" : "bg-gray-400 group-hover:bg-blue-400"
                   }`} />
                   {/* Vertical Line */}
                   <div className={`absolute top-0 left-1/2 w-[2px] h-full -translate-x-1/2 rounded-full transition-colors duration-300 ${
-                    isOpen ? "bg-blue-600" : "bg-gray-400 group-hover:bg-blue-400"
+                    isOpen ? "bg-accent" : "bg-gray-400 group-hover:bg-blue-400"
                   }`} />
                 </motion.div>
               </div>

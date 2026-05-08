@@ -33,7 +33,7 @@ const FAQItem = ({ faq, isOpen, toggle }: { faq: FAQDataItem; isOpen: boolean; t
             transition={{ duration: 0.4, ease: [0.33, 1, 0.68, 1] }}
             className="overflow-hidden"
           >
-            <p className="pb-10 text-slate-900 text-base leading-relaxed max-w-3xl">
+            <p className="pb-10 text-heading text-base leading-relaxed max-w-3xl">
               {faq.answer}
             </p>
           </motion.div>
@@ -55,14 +55,14 @@ export const FAQ = () => {
             <h2 className="text-3xl md:text-5xl font-black text-heading uppercase tracking-tighter mb-8 leading-tight">
               Technical <br /> <span className="text-primary italic">Intelligence</span>
             </h2>
-            <p className="text-slate-900 text-sm md:text-base leading-relaxed mb-12">
+            <p className="text-heading text-sm md:text-base leading-relaxed mb-12">
               Common inquiries regarding our engineering delivery models.
             </p>
             
             <div className="p-8 bg-slate-50 rounded-2xl border border-gray-100 relative group overflow-hidden">
               <HelpCircle className="absolute -right-4 -bottom-4 w-24 h-24 text-primary opacity-[0.03] group-hover:scale-110 transition-transform duration-700" />
               <h4 className="text-heading font-black uppercase text-xs tracking-widest mb-4">Still have questions?</h4>
-              <p className="text-slate-900 text-xs leading-relaxed mb-6">Our senior architects are available for a deeper technical dive into your infrastructure needs.</p>
+              <p className="text-heading text-xs leading-relaxed mb-6">Our senior architects are available for a deeper technical dive into your infrastructure needs.</p>
               <a href="/contact" className="text-primary text-[10px] font-black uppercase tracking-widest flex items-center gap-2 hover:translate-x-2 transition-transform">
                 Go to Consultation <Plus size={12} />
               </a>

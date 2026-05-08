@@ -22,7 +22,7 @@ export const SuccessCard = ({ title, category, image, index }: SuccessCardProps)
         damping: 15,
         stiffness: 100
       }}
-      className="group relative h-[450px] w-full rounded-[40px] overflow-hidden bg-white shadow-xl shadow-blue-500/5 preserve-3d"
+      className="group relative h-[450px] w-full rounded-[40px] overflow-hidden bg-white shadow-xl shadow-accent/5 preserve-3d"
       style={{ willChange: "transform, opacity" }}
     >
       {/* Conic Gradient Border Active on Hover */}

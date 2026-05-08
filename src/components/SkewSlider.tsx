@@ -23,7 +23,7 @@ const SliderItem = ({ image, title, category }: SliderItemProps) => {
       
       {/* Conic Border Stroke Animation on Hover */}
       <div className="absolute inset-0 opacity-0 group-hover:opacity-60 transition-opacity duration-700 pointer-events-none z-10">
-        <div className="absolute inset-[-2px] rounded-[42px] bg-conic-from-blue-600 via-cyan-400 to-blue-600 animate-spin-slow blur-[1px]" />
+        <div className="absolute inset-[-2px] rounded-[42px] bg-conic-from-primary via-accent to-primary animate-spin-slow blur-[1px]" />
       </div>
 
       <div className="absolute inset-x-0 bottom-0 bg-linear-to-t from-gray-900 via-gray-900/10 to-transparent opacity-60 group-hover:opacity-80 transition-opacity z-20" />
@@ -58,7 +58,7 @@ export const SkewSlider = () => {
     <div className="w-full py-10 overflow-hidden">
       <div className="container mx-auto px-6 mb-16 flex flex-col md:flex-row items-end justify-between gap-10">
         <div>
-          <span className="text-blue-600 font-black uppercase tracking-[0.4em] text-[11px] mb-6 block font-mono">// Velocity Tracked</span>
+          <span className="text-primary font-black uppercase tracking-[0.4em] text-[11px] mb-6 block font-mono">// Velocity Tracked</span>
           <h2 className="text-5xl md:text-7xl font-black text-gray-900 tracking-tighter italic uppercase leading-none">
             SKEW-MOTION <br />SUCCESS STORIES
           </h2>

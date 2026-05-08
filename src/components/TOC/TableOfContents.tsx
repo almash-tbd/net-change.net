@@ -120,7 +120,7 @@ export const TableOfContents: React.FC<TableOfContentsProps> = ({ containerId })
               </div>
               
               <span className={`text-[10px] font-bold uppercase tracking-widest leading-tight transition-colors ${
-                isActive ? "text-accent" : "text-slate-900 group-hover:text-primary"
+                isActive ? "text-accent" : "text-heading group-hover:text-primary"
               }`}>
                 {heading.text}
               </span>
@@ -132,7 +132,7 @@ export const TableOfContents: React.FC<TableOfContentsProps> = ({ containerId })
       {/* Progress Bar Visual */}
       <div className="pt-8 mt-4 border-t border-gray-50 opacity-50">
         <div className="flex justify-between items-center mb-2">
-            <span className="text-[8px] font-black uppercase tracking-[0.2em] text-slate-900">Quest Progress</span>
+            <span className="text-[8px] font-black uppercase tracking-[0.2em] text-heading">Quest Progress</span>
             <span className="text-[10px] font-black text-accent italic">
                 {Math.round(((headings.findIndex(h => h.id === activeId) + 1) / headings.length) * 100) || 0}%
             </span>

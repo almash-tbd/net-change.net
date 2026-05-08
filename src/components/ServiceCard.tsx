@@ -124,7 +124,7 @@ export const ServiceCard = ({ service, index }: ServiceCardProps) => {
         <h3 className="text-xl font-bold text-primary mb-4 tracking-tight group-hover:text-accent transition-colors uppercase text-left">
           {service.title}
         </h3>
-        <p className="text-slate-900 text-sm leading-relaxed mb-8 grow text-left italic">
+        <p className="text-heading text-sm leading-relaxed mb-8 grow text-left italic">
           "{service.description}"
         </p>
 
@@ -132,7 +132,7 @@ export const ServiceCard = ({ service, index }: ServiceCardProps) => {
         {service.features && (
           <div className="space-y-3 mb-8 text-left">
             {service.features.slice(0, 3).map((feature, idx) => (
-              <div key={idx} className="flex items-center gap-3 text-slate-900 transition-colors text-left uppercase text-[10px] font-bold tracking-tight">
+              <div key={idx} className="flex items-center gap-3 text-heading transition-colors text-left uppercase text-[10px] font-bold tracking-tight">
                 <CheckCircle2 size={14} className="text-accent" />
                 <span className="text-left">{feature}</span>
               </div>

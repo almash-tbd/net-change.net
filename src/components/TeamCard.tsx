@@ -19,8 +19,8 @@ export const TeamCard = ({ name, role, image, socials }: TeamCardProps) => {
     >
       {/* Headshot with Expert Aura */}
       <div className="relative mx-auto w-48 h-48 mb-8">
-        <div className="absolute inset-0 rounded-full bg-blue-500/20 blur-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-700 animate-pulse" />
-        <div className="absolute -inset-1 rounded-full bg-gradient-to-tr from-blue-600 to-cyan-400 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+        <div className="absolute inset-0 rounded-full bg-accent/20 blur-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-700 animate-pulse" />
+        <div className="absolute -inset-1 rounded-full bg-gradient-to-tr from-primary to-accent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
         <div className="relative w-full h-full rounded-full overflow-hidden border-4 border-white shadow-xl">
           <img src={image} alt={name} className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" />
         </div>
@@ -28,7 +28,7 @@ export const TeamCard = ({ name, role, image, socials }: TeamCardProps) => {
 
       <div className="overflow-hidden">
         <h4 className="text-xl font-black text-gray-900 uppercase italic tracking-tighter">{name}</h4>
-        <p className="text-blue-600 font-bold text-[11px] uppercase tracking-widest mt-1 mb-6">{role}</p>
+        <p className="text-primary font-bold text-[11px] uppercase tracking-widest mt-1 mb-6">{role}</p>
         
         {/* Social Container using Variants for high-tension spring feel */}
         <div className="flex justify-center gap-4">
@@ -51,7 +51,7 @@ export const TeamCard = ({ name, role, image, socials }: TeamCardProps) => {
                   }
                 }
               }}
-              className="w-10 h-10 rounded-2xl bg-gray-50 flex items-center justify-center text-gray-400 hover:text-blue-600 hover:bg-blue-50 transition-colors shadow-sm"
+              className="w-10 h-10 rounded-2xl bg-gray-50 flex items-center justify-center text-gray-400 hover:text-primary hover:bg-blue-50 transition-colors shadow-sm"
             >
               {social.icon}
             </motion.a>

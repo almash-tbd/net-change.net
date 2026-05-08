@@ -62,9 +62,9 @@ const ExpertCard = ({ name, role, image, index }: ExpertCardProps) => {
             <p className="text-blue-200 font-bold uppercase text-[9px] tracking-[0.2em]">{role}</p>
             
             <div className="flex gap-5 mt-8">
-              <Globe size={16} className="text-white hover:text-cyan-300 transition-colors" />
-              <MessageSquare size={16} className="text-white hover:text-cyan-300 transition-colors" />
-              <Mail size={16} className="text-white hover:text-cyan-300 transition-colors" />
+              <Globe size={16} className="text-white hover:text-accent transition-colors" />
+              <MessageSquare size={16} className="text-white hover:text-accent transition-colors" />
+              <Mail size={16} className="text-white hover:text-accent transition-colors" />
             </div>
           </motion.div>
         </div>

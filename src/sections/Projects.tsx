@@ -100,7 +100,7 @@ const ProjectSliderCard = ({
           <div className="flex items-center gap-6">
             <Link 
               href={`/projects/${project.slug}`} 
-              className="w-16 h-16 bg-white text-slate-950 rounded-full flex items-center justify-center shadow-premium transition-all duration-300 hover:bg-accent hover:text-white group no-underline"
+              className="w-16 h-16 bg-white text-heading rounded-full flex items-center justify-center shadow-premium transition-all duration-300 hover:bg-accent hover:text-white group no-underline"
             >
               <Plus size={28} className="group-hover:rotate-90 transition-transform duration-300" />
             </Link>
@@ -113,7 +113,7 @@ const ProjectSliderCard = ({
 
       {/* Inactive Overlay - Subtle Blur/Darken */}
       {!isActive && (
-        <div className="absolute inset-0 bg-slate-950/10 pointer-events-none transition-opacity duration-500" />
+        <div className="absolute inset-0 bg-primary/10 pointer-events-none transition-opacity duration-500" />
       )}
     </motion.div>
   );
@@ -152,11 +152,11 @@ export const Projects = () => {
   }, [activeIndex, scrollX]);
 
   return (
-    <section id="projects" className="py-8 md:py-10 bg-slate-950 relative overflow-hidden">
+    <section id="projects" className="py-8 md:py-10 bg-primary relative overflow-hidden">
       {/* Background Animated Gradient Mesh */}
       <div className="absolute inset-0 pointer-events-none">
         <div className="absolute top-[-10%] left-[-10%] w-full h-full bg-accent/5 rounded-full blur-[150px] animate-pulse" />
-        <div className="absolute bottom-[-10%] right-[-10%] w-[80%] h-[80%] bg-blue-500/5 rounded-full blur-[150px] animate-pulse" style={{ animationDelay: '2s' }} />
+        <div className="absolute bottom-[-10%] right-[-10%] w-[80%] h-[80%] bg-accent/5 rounded-full blur-[150px] animate-pulse" style={{ animationDelay: '2s' }} />
         
         {/* Subtle World Map Dot Texture */}
         <div className="absolute inset-0 opacity-[0.03] mix-blend-overlay" style={{ 
@@ -219,7 +219,7 @@ export const Projects = () => {
         <div className="flex items-center gap-8">
           <button 
             onClick={prevSlide}
-            className="w-16 h-16 rounded-full border border-white/10 flex items-center justify-center text-white hover:bg-white hover:text-slate-950 transition-all duration-500 group"
+            className="w-16 h-16 rounded-full border border-white/10 flex items-center justify-center text-white hover:bg-white hover:text-heading transition-all duration-500 group"
           >
             <ChevronLeft size={24} className="group-hover:-translate-x-1 transition-transform" />
           </button>
@@ -239,7 +239,7 @@ export const Projects = () => {
 
           <button 
             onClick={nextSlide}
-            className="w-16 h-16 rounded-full border border-white/10 flex items-center justify-center text-white hover:bg-white hover:text-slate-950 transition-all duration-500 group"
+            className="w-16 h-16 rounded-full border border-white/10 flex items-center justify-center text-white hover:bg-white hover:text-heading transition-all duration-500 group"
           >
             <ChevronRight size={24} className="group-hover:translate-x-1 transition-transform" />
           </button>
@@ -251,7 +251,7 @@ export const Projects = () => {
             className="group flex items-center gap-6 text-[10px] font-black uppercase tracking-[0.4em] text-white no-underline"
           >
             <span className="opacity-40 group-hover:opacity-100 transition-opacity">Explore All Work</span>
-            <div className="w-12 h-12 rounded-full bg-accent flex items-center justify-center text-slate-950 group-hover:scale-110 transition-transform">
+            <div className="w-12 h-12 rounded-full bg-accent flex items-center justify-center text-heading group-hover:scale-110 transition-transform">
               <ArrowRight size={20} />
             </div>
           </Link>

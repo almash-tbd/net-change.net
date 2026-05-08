@@ -59,7 +59,7 @@ export const Features = ({ isAboutPage = false }: { isAboutPage?: boolean }) => 
               Empowering Enterprises With <span className="text-accent">Premium IT</span> Solutions
             </h2>
             
-            <p className="text-slate-900 text-base md:text-lg leading-relaxed">
+            <p className="text-heading text-base md:text-lg leading-relaxed">
               Choosing the right IT partner is critical to your long-term success. Net-Change delivers enterprise-grade infrastructure with rapid response times and zero-trust security.
             </p>
           </div>
@@ -118,11 +118,11 @@ export const Features = ({ isAboutPage = false }: { isAboutPage?: boolean }) => 
                     {feature.title}
                   </h4>
                   
-                  <p className="text-sm text-slate-900 leading-relaxed grow">
+                  <p className="text-sm text-heading leading-relaxed grow">
                     {feature.description}
                   </p>
                   
-                  <div className="absolute bottom-0 left-0 w-full h-1 bg-linear-to-r from-accent to-blue-500 transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-left" />
+                  <div className="absolute bottom-0 left-0 w-full h-1 bg-linear-to-r from-accent to-accent transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-left" />
                 </motion.div>
               );
             })}
@@ -148,7 +148,7 @@ export const Features = ({ isAboutPage = false }: { isAboutPage?: boolean }) => 
               The Trusted <span className="text-accent">IT Partner</span> For Global Enterprise
             </h2>
 
-            <p className="text-slate-900 text-base md:text-lg mb-12 leading-relaxed">
+            <p className="text-heading text-base md:text-lg mb-12 leading-relaxed">
               Choosing the right IT partner is critical to your long-term success. Net-Change
               offers a unique combination of technical depth and industry experience.
             </p>
@@ -170,7 +170,7 @@ export const Features = ({ isAboutPage = false }: { isAboutPage?: boolean }) => 
                   </div>
                   <div className={isAboutPage ? 'group-hover:translate-y-[-2px] transition-all duration-500' : ''}>
                     <h4 className="text-lg font-bold uppercase tracking-tight mb-3 text-primary group-hover:text-accent transition-colors">{feature.title}</h4>
-                    <p className="text-sm text-slate-900 leading-relaxed">{feature.description}</p>
+                    <p className="text-sm text-heading leading-relaxed">{feature.description}</p>
                   </div>
                 </motion.div>
               ))}

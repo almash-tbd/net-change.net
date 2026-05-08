@@ -184,7 +184,7 @@ export const BlogCard = ({ post, index, isHomePreview, variant = "standard" }: B
             </div>
           </div>
 
-          <h3 className="text-2xl font-black text-heading mb-4 leading-[1.2] tracking-tight group-hover:text-primary transition-colors duration-300 transform-gpu" style={{ color: accentColor }}>
+          <h3 className="text-2xl font-black text-heading mb-4 leading-[1.2] tracking-tight group-hover:text-accent transition-colors duration-300 transform-gpu">
             {post.title}
           </h3>
 

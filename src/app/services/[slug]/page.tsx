@@ -122,7 +122,7 @@ export default function ServiceDetailPage() {
                 <div className="w-10 h-[1.5px] bg-accent" />
                 Overview
               </h2>
-              <h3 className="text-4xl md:text-5xl font-extrabold text-slate-950 leading-[1.1] tracking-tighter">
+              <h3 className="text-4xl md:text-5xl font-extrabold text-heading leading-[1.1] tracking-tighter">
                 Engineering <br/> <span className="italic text-slate-400">excellence</span> for the digital <span className="text-accent">core.</span>
               </h3>
             </div>
@@ -143,7 +143,7 @@ export default function ServiceDetailPage() {
         <div className="container mx-auto">
           <div className="max-w-2xl mb-16">
             <h2 className="text-xs font-black text-accent uppercase tracking-[0.4em] mb-6">Capabilities</h2>
-            <h3 className="text-4xl md:text-5xl font-extrabold text-slate-950 leading-[1.1] tracking-tighter uppercase">
+            <h3 className="text-4xl md:text-5xl font-extrabold text-heading leading-[1.1] tracking-tighter uppercase">
               Key <span className="text-accent">Offerings</span>
             </h3>
           </div>
@@ -157,7 +157,7 @@ export default function ServiceDetailPage() {
                 <div className="w-14 h-14 bg-slate-50 rounded-2xl flex items-center justify-center text-accent mb-8 border border-slate-100 group-hover:bg-accent group-hover:text-white transition-colors duration-500">
                   <CheckCircle2 size={24} />
                 </div>
-                <h4 className="text-xl font-bold text-slate-950 mb-4 group-hover:text-accent transition-colors uppercase tracking-tight">{offering}</h4>
+                <h4 className="text-xl font-bold text-heading mb-4 group-hover:text-accent transition-colors uppercase tracking-tight">{offering}</h4>
                 <p className="text-base text-slate-500 leading-relaxed">
                   Tailored integration and high-performance execution for {offering.toLowerCase()} requirements.
                 </p>
@@ -172,7 +172,7 @@ export default function ServiceDetailPage() {
         <div className="container mx-auto">
           <div className="text-center max-w-3xl mx-auto mb-20">
             <h2 className="text-xs font-black text-accent uppercase tracking-[0.4em] mb-6">Methodology</h2>
-            <h3 className="text-4xl md:text-5xl font-extrabold text-slate-950 leading-[1.1] tracking-tighter uppercase">
+            <h3 className="text-4xl md:text-5xl font-extrabold text-heading leading-[1.1] tracking-tighter uppercase">
               Strategic <span className="text-accent italic">Workflow</span>
             </h3>
           </div>
@@ -186,7 +186,7 @@ export default function ServiceDetailPage() {
                   <div className="w-20 h-20 rounded-full bg-white border-2 border-slate-100 flex items-center justify-center text-slate-400 mb-8 shadow-sm group-hover:border-accent group-hover:text-accent transition-all duration-500">
                     <step.icon size={28} />
                   </div>
-                  <h4 className="text-base font-black text-slate-950 uppercase tracking-tight mb-3">{step.title}</h4>
+                  <h4 className="text-base font-black text-heading uppercase tracking-tight mb-3">{step.title}</h4>
                   <p className="text-sm text-slate-500 leading-relaxed px-4">{step.desc}</p>
                   <div className="mt-6 text-xs font-black text-slate-200 group-hover:text-accent/30 transition-colors">0{idx+1}</div>
                 </div>
@@ -197,7 +197,7 @@ export default function ServiceDetailPage() {
       </section>
 
       {/* 5. Tech Stack */}
-      <section className="py-24 px-6 sm:px-10 lg:px-20 bg-slate-950 text-white rounded-[4rem] mx-4 my-10">
+      <section className="py-24 px-6 sm:px-10 lg:px-20 bg-primary text-white rounded-[4rem] mx-4 my-10">
         <div className="container mx-auto">
           <div className="grid lg:grid-cols-2 gap-20 items-center">
             <div>
@@ -233,7 +233,7 @@ export default function ServiceDetailPage() {
         <div className="container mx-auto">
           <div className="text-center max-w-3xl mx-auto mb-20">
             <h2 className="text-xs font-black text-accent uppercase tracking-[0.4em] mb-6">Scenarios</h2>
-            <h3 className="text-4xl md:text-5xl font-extrabold text-slate-950 leading-[1.1] tracking-tighter uppercase">
+            <h3 className="text-4xl md:text-5xl font-extrabold text-heading leading-[1.1] tracking-tighter uppercase">
               Real-World <span className="text-slate-400">Applications</span>
             </h3>
           </div>
@@ -251,7 +251,7 @@ export default function ServiceDetailPage() {
                    <div className="absolute top-8 left-8 text-[10px] font-black text-white/80 uppercase tracking-widest drop-shadow-sm">Case 0{idx+1}</div>
                 </div>
                 <div>
-                  <h4 className="text-2xl font-bold text-slate-950 mb-3">{useCase.title}</h4>
+                  <h4 className="text-2xl font-bold text-heading mb-3">{useCase.title}</h4>
                   <p className="text-base text-slate-500 leading-relaxed">{useCase.description}</p>
                 </div>
               </div>
@@ -272,7 +272,7 @@ export default function ServiceDetailPage() {
                        <Zap size={24} className={idx % 2 === 0 ? "text-accent group-hover:text-white" : "text-slate-400 group-hover:text-white"} />
                     </div>
                     <div>
-                      <h4 className="text-xl font-bold text-slate-950 mb-2 uppercase tracking-tight">{benefit.title}</h4>
+                      <h4 className="text-xl font-bold text-heading mb-2 uppercase tracking-tight">{benefit.title}</h4>
                       <p className="text-base text-slate-500 leading-relaxed max-w-sm">{benefit.description}</p>
                     </div>
                   </div>
@@ -281,7 +281,7 @@ export default function ServiceDetailPage() {
             </div>
             <div className="order-1 lg:order-2">
               <h2 className="text-xs font-black text-accent uppercase tracking-[0.4em] mb-6">Value</h2>
-              <h3 className="text-4xl md:text-6xl font-extrabold text-slate-950 leading-[1] uppercase tracking-tighter mb-8">
+              <h3 className="text-4xl md:text-6xl font-extrabold text-heading leading-[1] uppercase tracking-tighter mb-8">
                 Core <br/> <span className="text-accent italic">Advantages.</span>
               </h3>
               <p className="text-lg text-slate-600 leading-relaxed mb-10 max-w-md">
@@ -300,11 +300,11 @@ export default function ServiceDetailPage() {
             <div className="flex flex-col md:flex-row items-end justify-between mb-16 gap-8">
               <div className="max-w-2xl">
                 <h2 className="text-xs font-black text-accent uppercase tracking-[0.4em] mb-6">Portfolio</h2>
-                <h3 className="text-4xl md:text-5xl font-extrabold text-slate-950 leading-[1.1] tracking-tighter uppercase">
+                <h3 className="text-4xl md:text-5xl font-extrabold text-heading leading-[1.1] tracking-tighter uppercase">
                   Related <span className="text-accent">Success Stories</span>
                 </h3>
               </div>
-              <Link href="/projects" className="group flex items-center gap-4 text-xs font-black uppercase tracking-[0.3em] text-slate-950 hover:text-accent transition-colors pb-2 border-b-2 border-slate-100 hover:border-accent">
+              <Link href="/projects" className="group flex items-center gap-4 text-xs font-black uppercase tracking-[0.3em] text-heading hover:text-accent transition-colors pb-2 border-b-2 border-slate-100 hover:border-accent">
                 All Projects <ArrowRight size={16} />
               </Link>
             </div>
@@ -323,7 +323,7 @@ export default function ServiceDetailPage() {
           <div className="max-w-4xl mx-auto">
             <div className="text-center mb-20">
               <h2 className="text-xs font-black text-accent uppercase tracking-[0.4em] mb-6">Intelligence</h2>
-              <h3 className="text-4xl md:text-5xl font-extrabold text-slate-950 leading-[1.1] tracking-tighter uppercase">
+              <h3 className="text-4xl md:text-5xl font-extrabold text-heading leading-[1.1] tracking-tighter uppercase">
                 Common <span className="text-slate-400">Questions</span>
               </h3>
             </div>
@@ -340,7 +340,7 @@ export default function ServiceDetailPage() {
       {/* 10. CTA */}
       <section className="py-24 px-6 sm:px-10 lg:px-20 bg-white overflow-hidden">
         <div className="container mx-auto">
-          <div className="bg-slate-950 rounded-[4rem] p-12 md:p-24 text-center relative overflow-hidden group">
+          <div className="bg-primary rounded-[4rem] p-12 md:p-24 text-center relative overflow-hidden group">
             {/* Animated BG elements */}
             <div className="absolute top-0 right-0 w-1/3 h-full bg-linear-to-l from-accent/10 to-transparent skew-x-12 translate-x-20" />
             <div className="absolute bottom-0 left-0 w-1/3 h-full bg-linear-to-r from-accent/5 to-transparent -skew-x-12 -translate-x-20" />
@@ -384,7 +384,7 @@ function FAQItem({ question, answer }: { question: string; answer: string }) {
         onClick={() => setIsOpen(!isOpen)}
         className="w-full p-6 md:p-8 flex items-center justify-between text-left group"
       >
-        <span className="text-lg md:text-xl font-bold text-slate-950 group-hover:text-accent transition-colors uppercase tracking-tight">
+        <span className="text-lg md:text-xl font-bold text-heading group-hover:text-accent transition-colors uppercase tracking-tight">
           {question}
         </span>
         <div className={`w-10 h-10 rounded-full flex items-center justify-center transition-all duration-500 ${isOpen ? 'bg-accent text-white rotate-180' : 'bg-slate-50 text-slate-400'}`}>

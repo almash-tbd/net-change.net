@@ -20,7 +20,7 @@ export const LiquidCTA = ({ title, subtitle }: LiquidCTAProps) => {
             repeat: Infinity,
             ease: "linear"
           }}
-          className="relative rounded-[40px] p-20 text-center overflow-hidden bg-gradient-to-r from-blue-600 via-cyan-500 to-blue-800 bg-[length:400%_400%] shadow-2xl shadow-blue-500/20"
+          className="relative rounded-[40px] p-20 text-center overflow-hidden bg-gradient-to-r from-accent via-accent to-accent bg-[length:400%_400%] shadow-2xl shadow-accent/20"
         >
           {/* Liquid Mask Overlay */}
           <div className="absolute inset-0 bg-white/5 backdrop-blur-[2px]" />
@@ -35,7 +35,7 @@ export const LiquidCTA = ({ title, subtitle }: LiquidCTAProps) => {
             </h2>
             <p className="text-white/80 text-xl font-bold italic mb-12 max-w-2xl mx-auto uppercase tracking-widest">// {subtitle}</p>
 
-            <button className="h-16 px-12 bg-white text-blue-600 font-black uppercase tracking-[0.2em] text-[11px] rounded-2xl hover:bg-gray-50 transition-all shadow-xl hover:scale-105 active:scale-95">
+            <button className="h-16 px-12 bg-white text-accent font-black uppercase tracking-[0.2em] text-[11px] rounded-2xl hover:bg-gray-50 transition-all shadow-xl hover:scale-105 active:scale-95">
               Launch Intelligence Audit
             </button>
           </div>

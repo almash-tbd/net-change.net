@@ -44,7 +44,7 @@ export const AboutExpertise = () => {
                 <item.icon size={26} />
               </div>
               <h3 className="text-xl font-bold text-primary mb-4 uppercase tracking-tight group-hover:text-accent transition-colors">{item.title}</h3>
-              <p className="text-slate-900 text-sm leading-relaxed font-medium">{item.desc}</p>
+              <p className="text-heading text-sm leading-relaxed font-medium">{item.desc}</p>
             </motion.div>
           ))}
         </div>

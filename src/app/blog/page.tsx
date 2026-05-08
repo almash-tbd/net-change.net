@@ -37,7 +37,7 @@ export default function BlogPage() {
             <div className="hidden md:block text-right">
               <div className="inline-flex items-center gap-4 px-6 py-3 rounded-2xl bg-light border border-gray-100 shadow-sm">
                 <div className="w-2 h-2 rounded-full bg-accent animate-pulse" />
-                <span className="text-[11px] text-slate-900 font-bold uppercase tracking-widest">
+                <span className="text-[11px] text-heading font-bold uppercase tracking-widest">
                   Active Archive: {blogPosts.length} Sectors
                 </span>
               </div>

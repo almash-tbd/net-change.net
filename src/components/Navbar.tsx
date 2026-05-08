@@ -74,7 +74,7 @@ export const Navbar = () => {
           {/* Logo */}
           <Link href="/" className="flex items-center no-underline shrink-0 select-none">
             <img 
-              src="/images/logo/logo.png" 
+              src="/images/logo/logo-Copy.png" 
               alt="Net-Change Logo" 
               className="h-[35px] lg:h-[45px] w-auto object-contain"
             />
