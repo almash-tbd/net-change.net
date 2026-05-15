@@ -173,16 +173,6 @@ export const BlogCard = ({ post, index, isHomePreview, variant = "standard" }: B
         <div className={`relative p-8 flex flex-col grow bg-linear-to-b ${
           isHomePreview ? "from-white/10 to-transparent" : "from-white to-slate-50/30"
         }`}>
-          {/* Author info */}
-          <div className="flex items-center gap-3 mb-6">
-            <div className="relative w-8 h-8 rounded-full overflow-hidden border-2 border-white shadow-sm shrink-0">
-              <Image src={post.authorImage} alt={post.author} fill sizes="32px" className="object-cover" />
-            </div>
-            <div className="flex flex-col">
-              <span className="text-[10px] font-bold text-heading/90 leading-none mb-0.5">{post.author}</span>
-              <span className="text-[9px] font-medium text-text/50 uppercase tracking-wider">{post.date}</span>
-            </div>
-          </div>
 
           <h3 className="text-2xl font-black text-heading mb-4 leading-[1.2] tracking-tight group-hover:text-accent transition-colors duration-300 transform-gpu">
             {post.title}

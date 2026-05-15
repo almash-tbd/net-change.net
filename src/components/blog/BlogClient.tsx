@@ -56,7 +56,7 @@ export const BlogClient = ({ post }: { post: BlogPost }) => {
             post.title
           )
         }
-        description={`${post.author} • ${post.date} • 8 Min Read`}
+        description="8 Min Read"
         image={post.image}
         category={post.category}
         label="Blog Article"
@@ -149,8 +149,8 @@ export const BlogClient = ({ post }: { post: BlogPost }) => {
                   {/* Author Highlight */}
                   <div className="p-10 rounded-2xl bg-white border border-gray-100 shadow-premium">
                     <div className="flex items-center gap-5 mb-6">
-                      <div className="w-16 h-16 rounded-2xl overflow-hidden shadow-md">
-                        <img src={post.authorImage} alt={post.author} className="w-full h-full object-cover" />
+                      <div className="w-16 h-16 rounded-2xl overflow-hidden shadow-md bg-accent flex items-center justify-center text-white text-2xl font-bold">
+                        {post.author.charAt(0).toUpperCase()}
                       </div>
                       <div>
                         <h4 className="text-lg font-bold text-primary leading-tight">{post.author}</h4>

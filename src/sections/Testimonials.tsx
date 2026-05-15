@@ -101,7 +101,6 @@ export const Testimonials = () => {
                   <div className="flex flex-col md:flex-row md:items-center justify-between gap-8">
                     <div>
                       <h4 className="text-lg text-primary font-bold uppercase tracking-tight">{testimonials[active].name}</h4>
-                      <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-accent mt-2">{testimonials[active].role}</p>
                     </div>
 
                     <div className="flex gap-4">
