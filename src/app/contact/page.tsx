@@ -13,7 +13,7 @@ export default function ContactPage() {
       <StandardHero
         title={<>Consult with Our <span className="accent italic">Engineering Specialists</span></>}
         description="Partner with technical experts to solve complex architectural challenges and accelerate your digital roadmap."
-        image="/images/hero/contact-hero.png"
+        image="/images/hero/contact-hero.webp"
         label="Engagement"
         category="Direct Response"
       />

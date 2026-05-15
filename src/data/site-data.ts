@@ -343,7 +343,7 @@ export const blogPosts: BlogPost[] = [
     slug: "cognitive-design-user-retention",
     title: "Cognitive Design: The Neuroscience of User Retention",
     description: "Applying psychological principles and neuro-design to create interfaces that drive engagement and long-term retention.",
-    image: "/images/blog/hero_listing.webp",
+    image: "/images/blog/listing_secondary.webp",
     author: "M. Sharma",
     authorRole: "Chief Technology Architect",
     authorImage: "/images/blog/author_marcus.webp",
@@ -1068,28 +1068,28 @@ export const teamMembers: TeamMember[] = [
   {
     name: "Aarav Sharma",
     role: "Technical Lead",
-    image: "images/home/aarav.jpg",
+    image: "/images/home/Aarav.jpg",
     bio: "Aarav brings 15+ years of experience in network management, ensuring our system is always reliable.",
     socials: { twitter: "#", linkedin: "#", github: "#" }
   },
   {
     name: "Priya Verma",
     role: "Network Specialist",
-    image: "images/home/priya.jpg",
+    image: "/images/home/Priya.jpg",
     bio: "Priya focuses on high-speed network performance and ensures our users never face downtime.",
     socials: { twitter: "#", linkedin: "#", github: "#" }
   },
   {
     name: "Arjun Mehta",
     role: "Security Admin",
-    image: "images/home/arjun.jpg",
+    image: "/images/home/Arjun.jpg",
     bio: "Arjun is an expert in network security, building safe and secure systems for all users.",
     socials: { twitter: "#", linkedin: "#", github: "#" }
   },
   {
     name: "Neha Gupta",
     role: "Data Analyst",
-    image: "images/home/Neha.jpg",
+    image: "/images/home/Neha.jpg",
     bio: "Neha transforms network stats into clear charts that are easy for anyone to understand.",
     socials: { twitter: "#", linkedin: "#", github: "#" }
   }

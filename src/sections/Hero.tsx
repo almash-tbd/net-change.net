@@ -12,7 +12,7 @@ export const Hero = () => {
       <StandardHero
         title={<>Building <span className="accent italic">High Speed</span> Digital Systems</>}
         description="Empowering global enterprises with bespoke software engineering and cloud-native solutions designed for scale, security, and velocity."
-        image="/images/hero/solutek_hero.png"
+        image="/images/hero/solutek_hero.webp"
         label="IT Transformation & Innovation"
         ctaText="Explore Services"
         ctaHref="/services"

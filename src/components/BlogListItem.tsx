@@ -13,7 +13,7 @@ interface BlogListItemProps {
   isWide?: boolean;
 }
 
-const DEFAULT_BLOG_IMAGE = "/images/blog/hero_listing.webp";
+const DEFAULT_BLOG_IMAGE = "/images/blog/listing_secondary.webp";
 
 export const BlogListItem = ({ post, index, isFeatured = false, isWide = false }: BlogListItemProps) => {
   const [imgError, setImgError] = useState(false);

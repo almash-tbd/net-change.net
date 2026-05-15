@@ -7,7 +7,7 @@ export default function PrivacyPolicyPage() {
       <StandardHero
         title={<>Privacy <span className="accent italic">Policy</span></>}
         description="Learn how Net Change protects your personal data and privacy."
-        image="/images/hero/contact-hero.png"
+        image="/images/hero/contact-hero.webp"
         label="Legal"
         category="Information"
       />

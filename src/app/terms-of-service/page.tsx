@@ -7,7 +7,7 @@ export default function TermsOfServicePage() {
       <StandardHero
         title={<>Terms of <span className="accent italic">Service</span></>}
         description="The terms and conditions governing your use of Net Change services."
-        image="/images/hero/contact-hero.png"
+        image="/images/hero/contact-hero.webp"
         label="Legal"
         category="Agreement"
       />

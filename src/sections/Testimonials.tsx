@@ -8,31 +8,31 @@ const testimonials = [
   {
     name: "Rahul Pawar",
     role: "CEO at TechFlow",
-    image: "images/home/Rahul.webp",
+    image: "/images/home/Rahul.webp",
     feedback: "Net-Change has been a game-changer for our cloud infrastructure. Their proactive approach to security and constant monitoring gives us the peace of mind to focus on our core business scaling.",
   },
   {
     name: "Riya Patel",
     role: "CTO at InnovateX",
-    image: "images/home/Riya.jpg",
+    image: "/images/home/Riya.jpg",
     feedback: "The level of expertise and dedication shown by the Net-Change team is unparalleled. They didn't just migrate our data; they re-architected our entire backend for superior performance.",
   },
   {
     name: "Amit Trivedi",
     role: "Product Manager at Vertex Hub",
-    image: "images/home/Amit.webp",
+    image: "/images/home/Amit.webp",
     feedback: "The data analytics solutions provided by Net-Change helped us identify $500k in annual savings. Their predictive modeling is incredibly accurate and intuitive, allowing for rapid decision making.",
   },
   {
     name: "Anjali Rao",
     role: "Solutions Architect at Global Peak",
-    image: "images/home/anjali.webp",
+    image: "/images/home/anjali.webp",
     feedback: "Security was our top concern when moving to a hybrid cloud model. Net-Change implemented a zero-trust framework that significantly improved our resilience without compromising developer speed.",
   },
   {
     name: "Ishaan Kapoor",
     role: "Director of IT at FutureScale",
-    image: "images/home/Ishaan.webp",
+    image: "/images/home/ishaan.webp",
     feedback: "Typically, custom dev creates technical debt. However, Net-Change builds with such cinematic precision and clean architecture that our internal team reached peak efficiency within weeks of launch.",
   },
 ];
